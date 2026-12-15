@@ -6,11 +6,28 @@ from icalendar import Calendar, Event
 
 # Load credentials from environment
 CLIENT_ID = os.environ.get("CLIENT_ID")
-ACCESS_TOKEN = os.environ.get("ACCESS_TOKEN")
+CLIENT_SECRET = os.environ.get("CLIENT_SECRET")
+
+# Twitch app tokens expire after about 60 days, so request a new one each run
+def get_access_token():
+    if not CLIENT_ID or not CLIENT_SECRET:
+        raise SystemExit("❌ CLIENT_ID and CLIENT_SECRET must both be set")
+    r = requests.post(
+        "https://id.twitch.tv/oauth2/token",
+        data={
+            "client_id": CLIENT_ID,
+            "client_secret": CLIENT_SECRET,
+            "grant_type": "client_credentials",
+        },
+        timeout=30,
+    )
+    if r.status_code != 200:
+        raise SystemExit(f"❌ Twitch token error: {r.status_code}\n{r.text}")
+    return r.json()["access_token"]
 
 HEADERS = {
     "Client-ID": CLIENT_ID,
-    "Authorization": f"Bearer {ACCESS_TOKEN}"
+    "Authorization": f"Bearer {get_access_token()}"
 }
 
 ICS_FILE = "docs/igdb_releases.ics"

@@ -29,7 +29,7 @@ jobs:
       - name: Run calendar script
         env:
           CLIENT_ID: ${{ secrets.CLIENT_ID }}
-          ACCESS_TOKEN: ${{ secrets.ACCESS_TOKEN }}
+          CLIENT_SECRET: ${{ secrets.CLIENT_SECRET }}
         run: python generate_calendar.py
 
       - name: Commit and push updated .ics file

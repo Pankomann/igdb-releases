@@ -1,4 +1,12 @@
-requests
-ics
-icalendar
-python-dateutil
+# Used directly by generate_calendar.py
+icalendar==7.3.3
+requests==2.34.2
+
+# Needed by the packages above
+certifi==2026.11.20
+charset-normalizer==3.5.3
+idna==3.22
+python-dateutil==4.0.0
+six==1.17.0
+tzdata==2026.6
+urllib3==2.8.1

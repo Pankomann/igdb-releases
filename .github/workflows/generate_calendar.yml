@@ -2,7 +2,7 @@ name: Generate IGDB Calendar
 
 on:
   schedule:
-    - cron: '0 0 * * *'     # runs daily at midnight UTC
+    - cron: '17 3 * * *'    # runs daily at 03:17 UTC (off-peak, to reduce GitHub delays)
   workflow_dispatch:        # allows manual trigger from GitHub interface
 
 permissions:

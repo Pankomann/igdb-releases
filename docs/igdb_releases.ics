@@ -7,7 +7,7 @@ BEGIN:VEVENT
 SUMMARY:Greak 2: Alliance of the Storms (Full Release) [Nintendo Switch\, 
  PC (Microsoft Windows)\, PlayStation 5\, Xbox Series X|S]
 DTSTART;VALUE=DATE:20270630
-DTSTAMP:20261225T104445Z
+DTSTAMP:20261226T101410Z
 UID:greak-2-alliance-of-the-storms-Full Release-2027-06-30@pankomann.githu
  b.io
 DESCRIPTION:https://www.igdb.com/games/greak-2-alliance-of-the-storms
@@ -16,7 +16,7 @@ BEGIN:VEVENT
 SUMMARY:Arizona Sunshine (Full Release) [Nintendo Switch 2\, PC (Microsoft
   Windows)\, PlayStation 5\, Xbox Series X|S]
 DTSTART;VALUE=DATE:20270121
-DTSTAMP:20261225T104445Z
+DTSTAMP:20261226T101410Z
 UID:arizona-sunshine--1-Full Release-2027-01-21@pankomann.github.io
 DESCRIPTION:https://www.igdb.com/games/arizona-sunshine--1
 END:VEVENT
@@ -24,7 +24,7 @@ BEGIN:VEVENT
 SUMMARY:Hyrule Warriors: Age of Calamity - Definitive Edition (Full Releas
  e) [Nintendo Switch 2]
 DTSTART;VALUE=DATE:20270225
-DTSTAMP:20261225T104445Z
+DTSTAMP:20261226T101410Z
 UID:hyrule-warriors-age-of-calamity-definitive-edition-Full Release-2027-0
  2-25@pankomann.github.io
 DESCRIPTION:https://www.igdb.com/games/hyrule-warriors-age-of-calamity-def
@@ -34,7 +34,7 @@ BEGIN:VEVENT
 SUMMARY:My Arms Are Longer Now (Full Release) [Nintendo Switch\, PC (Micro
  soft Windows)\, PlayStation 5]
 DTSTART;VALUE=DATE:20270311
-DTSTAMP:20261225T104445Z
+DTSTAMP:20261226T101410Z
 UID:my-arms-are-longer-now-Full Release-2027-03-11@pankomann.github.io
 DESCRIPTION:https://www.igdb.com/games/my-arms-are-longer-now
 END:VEVENT
@@ -42,14 +42,14 @@ BEGIN:VEVENT
 SUMMARY:Hela: Of Mice & Magic (Full Release) [Nintendo Switch 2\, PC (Micr
  osoft Windows)\, PlayStation 5\, Xbox Series X|S]
 DTSTART;VALUE=DATE:20261201
-DTSTAMP:20261225T104445Z
+DTSTAMP:20261226T101410Z
 UID:hela-of-mice-and-magic-Full Release-2026-12-01@pankomann.github.io
 DESCRIPTION:https://www.igdb.com/games/hela-of-mice-and-magic
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:TankRat (Full Release) [PC (Microsoft Windows)\, PlayStation 5]
 DTSTART;VALUE=DATE:20270115
-DTSTAMP:20261225T104445Z
+DTSTAMP:20261226T101410Z
 UID:tankrat-Full Release-2027-01-15@pankomann.github.io
 DESCRIPTION:https://www.igdb.com/games/tankrat
 END:VEVENT
@@ -57,7 +57,7 @@ BEGIN:VEVENT
 SUMMARY:Kitsune: The Journey of Adashino (Full Release) [Mac\, Nintendo Sw
  itch\, Nintendo Switch 2\, PC (Microsoft Windows)]
 DTSTART;VALUE=DATE:20270630
-DTSTAMP:20261225T104445Z
+DTSTAMP:20261226T101410Z
 UID:kitsune-the-journey-of-adashino-Full Release-2027-06-30@pankomann.gith
  ub.io
 DESCRIPTION:https://www.igdb.com/games/kitsune-the-journey-of-adashino
@@ -66,7 +66,7 @@ BEGIN:VEVENT
 SUMMARY:Mr Magpie's Harmless Card Game (Beta) [Mac\, PC (Microsoft Windows
  )\, Web browser]
 DTSTART;VALUE=DATE:20250326
-DTSTAMP:20261225T104445Z
+DTSTAMP:20261226T101410Z
 UID:mr-magpies-harmless-card-game-Beta-2025-03-26@pankomann.github.io
 DESCRIPTION:https://www.igdb.com/games/mr-magpies-harmless-card-game
 END:VEVENT
@@ -74,7 +74,7 @@ BEGIN:VEVENT
 SUMMARY:Mr Magpie's Harmless Card Game (Full Release) [Mac\, Nintendo Swit
  ch 2\, PC (Microsoft Windows)\, PlayStation 5\, Xbox Series X|S]
 DTSTART;VALUE=DATE:20270218
-DTSTAMP:20261225T104445Z
+DTSTAMP:20261226T101410Z
 UID:mr-magpies-harmless-card-game-Full Release-2027-02-18@pankomann.github
  .io
 DESCRIPTION:https://www.igdb.com/games/mr-magpies-harmless-card-game
@@ -83,15 +83,38 @@ BEGIN:VEVENT
 SUMMARY:Demi and the Fractured Dream (Full Release) [Nintendo Switch\, Nin
  tendo Switch 2\, PC (Microsoft Windows)\, PlayStation 5\, Xbox Series X|S]
 DTSTART;VALUE=DATE:20270211
-DTSTAMP:20261225T104445Z
+DTSTAMP:20261226T101410Z
 UID:demi-and-the-fractured-dream-Full Release-2027-02-11@pankomann.github.
  io
 DESCRIPTION:https://www.igdb.com/games/demi-and-the-fractured-dream
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Prison of Husks (Full Release) [Mac\, PC (Microsoft Windows)\, Pla
+ yStation 5]
+DTSTART;VALUE=DATE:20270127
+DTSTAMP:20261226T101410Z
+UID:prison-of-husks-Full Release-2027-01-27@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/prison-of-husks
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Defilade (Early Access) [PC (Microsoft Windows)]
+DTSTART;VALUE=DATE:20261215
+DTSTAMP:20261226T101410Z
+UID:defilade-Early Access-2026-12-15@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/defilade
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Hark the Ghoul (Full Release) [Nintendo Switch\, Nintendo Switch 2
+ \, PC (Microsoft Windows)\, PlayStation 5\, Xbox Series X|S]
+DTSTART;VALUE=DATE:20270121
+DTSTAMP:20261226T101410Z
+UID:hark-the-ghoul-Full Release-2027-01-21@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/hark-the-ghoul
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Portabellows (Full Release) [PC (Microsoft Windows)]
 DTSTART;VALUE=DATE:20270120
-DTSTAMP:20261225T104445Z
+DTSTAMP:20261226T101410Z
 UID:portabellows-Full Release-2027-01-20@pankomann.github.io
 DESCRIPTION:https://www.igdb.com/games/portabellows
 END:VEVENT
@@ -99,7 +122,7 @@ BEGIN:VEVENT
 SUMMARY:Final Fantasy VII Revelation (Full Release) [Nintendo Switch 2\, P
  C (Microsoft Windows)\, PlayStation 5\, Xbox Series X|S]
 DTSTART;VALUE=DATE:20270408
-DTSTAMP:20261225T104445Z
+DTSTAMP:20261226T101410Z
 UID:final-fantasy-vii-revelation-Full Release-2027-04-08@pankomann.github.
  io
 DESCRIPTION:https://www.igdb.com/games/final-fantasy-vii-revelation
@@ -108,7 +131,7 @@ BEGIN:VEVENT
 SUMMARY:Final Fantasy VII Revelation (Advanced Access) [Nintendo Switch 2
  \, PC (Microsoft Windows)\, PlayStation 5\, Xbox Series X|S]
 DTSTART;VALUE=DATE:20270407
-DTSTAMP:20261225T104445Z
+DTSTAMP:20261226T101410Z
 UID:final-fantasy-vii-revelation-Advanced Access-2027-04-07@pankomann.gith
  ub.io
 DESCRIPTION:https://www.igdb.com/games/final-fantasy-vii-revelation
@@ -117,7 +140,7 @@ BEGIN:VEVENT
 SUMMARY:Spook-A-Boo (Full Release) [Nintendo Switch\, PC (Microsoft Window
  s)]
 DTSTART;VALUE=DATE:20261231
-DTSTAMP:20261225T104445Z
+DTSTAMP:20261226T101410Z
 UID:spook-a-boo-Full Release-2026-12-31@pankomann.github.io
 DESCRIPTION:https://www.igdb.com/games/spook-a-boo
 END:VEVENT
@@ -126,71 +149,75 @@ SUMMARY:Wild n Chill (Full Release) [Mac\, Nintendo Switch\, Nintendo Swit
  ch 2\, PC (Microsoft Windows)\, PlayStation 5\, Xbox One\, Xbox Series X|S
  ]
 DTSTART;VALUE=DATE:20270801
-DTSTAMP:20261225T104445Z
+DTSTAMP:20261226T101410Z
 UID:wild-n-chill-Full Release-2027-08-01@pankomann.github.io
 DESCRIPTION:https://www.igdb.com/games/wild-n-chill
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Frieda is Changing (Full Release) [Mac\, PC (Microsoft Windows)]
-DTSTART;VALUE=DATE:20270308
-DTSTAMP:20261225T104445Z
-UID:frieda-is-changing-Full Release-2027-03-08@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/frieda-is-changing
+SUMMARY:Our Life: Now & Forever (Early Access) [Linux\, PC (Microsoft Wind
+ ows)]
+DTSTART;VALUE=DATE:20261127
+DTSTAMP:20261226T101410Z
+UID:our-life-now-and-forever-Early Access-2026-11-27@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/our-life-now-and-forever
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Ananta (Full Release) [Android\, PC (Microsoft Windows)\, PlayStat
- ion 5\, iOS]
-DTSTART;VALUE=DATE:20270115
-DTSTAMP:20261225T104445Z
-UID:ananta-Full Release-2027-01-15@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/ananta
+SUMMARY:Toxic Crusaders (Full Release) [Nintendo Switch\, PC (Microsoft Wi
+ ndows)\, PlayStation 4\, PlayStation 5\, Xbox One\, Xbox Series X|S]
+DTSTART;VALUE=DATE:20270401
+DTSTAMP:20261226T101410Z
+UID:toxic-crusaders--4-Full Release-2027-04-01@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/toxic-crusaders--4
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Deep Pixel Melancholy (Full Release) [PC (Microsoft Windows)]
-DTSTART;VALUE=DATE:20270119
-DTSTAMP:20261225T104445Z
-UID:deep-pixel-melancholy-Full Release-2027-01-19@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/deep-pixel-melancholy
+SUMMARY:Am I Nima (Full Release) [PC (Microsoft Windows)]
+DTSTART;VALUE=DATE:20261127
+DTSTAMP:20261226T101410Z
+UID:am-i-nima-Full Release-2026-11-27@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/am-i-nima
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Broken Sword: The Smoking Mirror - Reforged (Full Release) [Linux
- \, Mac\, Nintendo Switch\, PC (Microsoft Windows)\, PlayStation 5\, Xbox S
- eries X|S]
-DTSTART;VALUE=DATE:20270121
-DTSTAMP:20261225T104445Z
-UID:broken-sword-the-smoking-mirror-reforged-Full Release-2027-01-21@panko
- mann.github.io
-DESCRIPTION:https://www.igdb.com/games/broken-sword-the-smoking-mirror-ref
- orged
+SUMMARY:Demon Bluff (Full Release) [PC (Microsoft Windows)]
+DTSTART;VALUE=DATE:20270331
+DTSTAMP:20261226T101410Z
+UID:demon-bluff-Full Release-2027-03-31@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/demon-bluff
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Showa American Story (Full Release) [PC (Microsoft Windows)\, Play
  Station 5]
 DTSTART;VALUE=DATE:20271028
-DTSTAMP:20261225T104445Z
+DTSTAMP:20261226T101410Z
 UID:showa-american-story-Full Release-2027-10-28@pankomann.github.io
 DESCRIPTION:https://www.igdb.com/games/showa-american-story
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Trine 6: Together in Time (Full Release) [Nintendo Switch\, PC (Mi
- crosoft Windows)\, PlayStation 5\, Xbox Series X|S]
-DTSTART;VALUE=DATE:20270304
-DTSTAMP:20261225T104445Z
-UID:trine-6-together-in-time-Full Release-2027-03-04@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/trine-6-together-in-time
+SUMMARY:Nonolith (Full Release) [Linux\, Mac\, PC (Microsoft Windows)]
+DTSTART;VALUE=DATE:20270331
+DTSTAMP:20261226T101410Z
+UID:nonolith-Full Release-2027-03-31@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/nonolith
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:ReVamp (Full Release) [PC (Microsoft Windows)\, PlayStation 5]
-DTSTART;VALUE=DATE:20270630
-DTSTAMP:20261225T104445Z
-UID:revamp-Full Release-2027-06-30@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/revamp
+SUMMARY:Petit Planet (Full Release) [Nintendo Switch 2]
+DTSTART;VALUE=DATE:20271231
+DTSTAMP:20261226T101410Z
+UID:petit-planet-Full Release-2027-12-31@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/petit-planet
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Petit Planet (Full Release) [Android\, PC (Microsoft Windows)\, iO
+ S]
+DTSTART;VALUE=DATE:20261204
+DTSTAMP:20261226T101410Z
+UID:petit-planet-Full Release-2026-12-04@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/petit-planet
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Attack on Titan 3 (Full Release) [Nintendo Switch 2\, PC (Microsof
  t Windows)\, PlayStation 5\, Xbox Series X|S]
 DTSTART;VALUE=DATE:20261210
-DTSTAMP:20261225T104445Z
+DTSTAMP:20261226T101410Z
 UID:attack-on-titan-3-Full Release-2026-12-10@pankomann.github.io
 DESCRIPTION:https://www.igdb.com/games/attack-on-titan-3
 END:VEVENT
@@ -198,14 +225,14 @@ BEGIN:VEVENT
 SUMMARY:Attack on Titan 3 (Advanced Access) [PC (Microsoft Windows)\, Play
  Station 5\, Xbox Series X|S]
 DTSTART;VALUE=DATE:20261207
-DTSTAMP:20261225T104445Z
+DTSTAMP:20261226T101410Z
 UID:attack-on-titan-3-Advanced Access-2026-12-07@pankomann.github.io
 DESCRIPTION:https://www.igdb.com/games/attack-on-titan-3
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Touchstarved (Full Release) [Mac\, PC (Microsoft Windows)]
 DTSTART;VALUE=DATE:20270630
-DTSTAMP:20261225T104445Z
+DTSTAMP:20261226T101410Z
 UID:touchstarved--1-Full Release-2027-06-30@pankomann.github.io
 DESCRIPTION:https://www.igdb.com/games/touchstarved--1
 END:VEVENT
@@ -213,7 +240,7 @@ BEGIN:VEVENT
 SUMMARY:Silver Palace (Full Release) [Android\, PC (Microsoft Windows)\, P
  layStation 5\, iOS]
 DTSTART;VALUE=DATE:20261214
-DTSTAMP:20261225T104445Z
+DTSTAMP:20261226T101410Z
 UID:silver-palace-Full Release-2026-12-14@pankomann.github.io
 DESCRIPTION:https://www.igdb.com/games/silver-palace
 END:VEVENT
@@ -221,7 +248,7 @@ BEGIN:VEVENT
 SUMMARY:Holstin (Full Release) [Nintendo Switch\, Nintendo Switch 2\, PC (
  Microsoft Windows)\, PlayStation 5\, Xbox Series X|S]
 DTSTART;VALUE=DATE:20270930
-DTSTAMP:20261225T104445Z
+DTSTAMP:20261226T101410Z
 UID:holstin-Full Release-2027-09-30@pankomann.github.io
 DESCRIPTION:https://www.igdb.com/games/holstin
 END:VEVENT
@@ -229,7 +256,7 @@ BEGIN:VEVENT
 SUMMARY:The Expanse: Osiris Reborn (Full Release) [PC (Microsoft Windows)
  \, PlayStation 5\, Xbox Series X|S]
 DTSTART;VALUE=DATE:20270630
-DTSTAMP:20261225T104445Z
+DTSTAMP:20261226T101410Z
 UID:the-expanse-osiris-reborn-Full Release-2027-06-30@pankomann.github.io
 DESCRIPTION:https://www.igdb.com/games/the-expanse-osiris-reborn
 END:VEVENT
@@ -237,620 +264,206 @@ BEGIN:VEVENT
 SUMMARY:The Expanse: Osiris Reborn (Beta) [PC (Microsoft Windows)\, PlaySt
  ation 5\, Xbox Series X|S]
 DTSTART;VALUE=DATE:20260422
-DTSTAMP:20261225T104445Z
+DTSTAMP:20261226T101410Z
 UID:the-expanse-osiris-reborn-Beta-2026-04-22@pankomann.github.io
 DESCRIPTION:https://www.igdb.com/games/the-expanse-osiris-reborn
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Lords of the Fallen II (Full Release) [Nintendo Switch 2\, PC (Mic
- rosoft Windows)\, PlayStation 5\, Xbox Series X|S]
-DTSTART;VALUE=DATE:20270429
-DTSTAMP:20261225T104445Z
-UID:lords-of-the-fallen-ii-Full Release-2027-04-29@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/lords-of-the-fallen-ii
+SUMMARY:Vale's Echo (Full Release) [Mac\, PC (Microsoft Windows)]
+DTSTART;VALUE=DATE:20270301
+DTSTAMP:20261226T101410Z
+UID:vales-echo-Full Release-2027-03-01@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/vales-echo
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Chronoscript: The Endless End (Full Release) [PC (Microsoft Window
- s)\, PlayStation 5\, Xbox Series X|S]
-DTSTART;VALUE=DATE:20270930
-DTSTAMP:20261225T104445Z
-UID:chronoscript-the-endless-end-Full Release-2027-09-30@pankomann.github.
- io
-DESCRIPTION:https://www.igdb.com/games/chronoscript-the-endless-end
+SUMMARY:Fable (Advanced Access) [PC (Microsoft Windows)\, PlayStation 5\, 
+ Xbox Series X|S]
+DTSTART;VALUE=DATE:20270218
+DTSTAMP:20261226T101410Z
+UID:fable--1-Advanced Access-2027-02-18@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/fable--1
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Muramasa: Revenant Blades (Full Release) [Nintendo Switch\, Ninten
- do Switch 2\, PC (Microsoft Windows)\, PlayStation 5]
-DTSTART;VALUE=DATE:20270204
-DTSTAMP:20261225T104445Z
-UID:muramasa-revenant-blades-Full Release-2027-02-04@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/muramasa-revenant-blades
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Arcane Eats (Full Release) [PC (Microsoft Windows)]
-DTSTART;VALUE=DATE:20270303
-DTSTAMP:20261225T104445Z
-UID:arcane-eats-Full Release-2027-03-03@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/arcane-eats
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Kirby and the World Beyond (Full Release) [Nintendo Switch 2]
-DTSTART;VALUE=DATE:20270304
-DTSTAMP:20261225T104445Z
-UID:kirby-and-the-world-beyond-Full Release-2027-03-04@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/kirby-and-the-world-beyond
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:God of War Laufey (Full Release) [PlayStation 5]
-DTSTART;VALUE=DATE:20270520
-DTSTAMP:20261225T104445Z
-UID:god-of-war-laufey-Full Release-2027-05-20@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/god-of-war-laufey
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Usual June (Full Release) [Mac\, PC (Microsoft Windows)\, Xbox Ser
- ies X|S]
-DTSTART;VALUE=DATE:20270120
-DTSTAMP:20261225T104445Z
-UID:usual-june-Full Release-2027-01-20@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/usual-june
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Sale a Devolver (Full Release) [PC (Microsoft Windows)]
-DTSTART;VALUE=DATE:20270401
-DTSTAMP:20261225T104445Z
-UID:sale-a-devolver-Full Release-2027-04-01@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/sale-a-devolver
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Sale a Devolver (Beta) [PC (Microsoft Windows)]
-DTSTART;VALUE=DATE:20261106
-DTSTAMP:20261225T104445Z
-UID:sale-a-devolver-Beta-2026-11-06@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/sale-a-devolver
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Lenin Street Geek Shop (Full Release) [PC (Microsoft Windows)]
-DTSTART;VALUE=DATE:20270122
-DTSTAMP:20261225T104445Z
-UID:lenin-street-geek-shop-Full Release-2027-01-22@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/lenin-street-geek-shop
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Shadow Sacrament: The Roots of Evil (Full Release) [PC (Microsoft 
- Windows)]
-DTSTART;VALUE=DATE:20270630
-DTSTAMP:20261225T104445Z
-UID:shadow-sacrament-the-roots-of-evil-Full Release-2027-06-30@pankomann.g
- ithub.io
-DESCRIPTION:https://www.igdb.com/games/shadow-sacrament-the-roots-of-evil
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Another Door (Full Release) [PC (Microsoft Windows)]
-DTSTART;VALUE=DATE:20270331
-DTSTAMP:20261225T104445Z
-UID:another-door-Full Release-2027-03-31@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/another-door
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Acornia: Mirror Worlds (Full Release) [Nintendo Switch 2\, PC (Mic
- rosoft Windows)\, PlayStation 5\, Xbox Series X|S]
-DTSTART;VALUE=DATE:20270304
-DTSTAMP:20261225T104445Z
-UID:acornia-mirror-worlds-Full Release-2027-03-04@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/acornia-mirror-worlds
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:AGX GP (Full Release) [PC (Microsoft Windows)]
-DTSTART;VALUE=DATE:20270331
-DTSTAMP:20261225T104445Z
-UID:agx-gp-Full Release-2027-03-31@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/agx-gp
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Son of Thanjai (Full Release) [PC (Microsoft Windows)\, PlayStatio
- n 5\, Xbox Series X|S]
-DTSTART;VALUE=DATE:20270630
-DTSTAMP:20261225T104445Z
-UID:son-of-thanjai-Full Release-2027-06-30@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/son-of-thanjai
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Dungeons & Dragons: Long Rest Tavern (Full Release) [PC (Microsoft
-  Windows)]
-DTSTART;VALUE=DATE:20270121
-DTSTAMP:20261225T104445Z
-UID:dungeons-and-dragons-long-rest-tavern-Full Release-2027-01-21@pankoman
- n.github.io
-DESCRIPTION:https://www.igdb.com/games/dungeons-and-dragons-long-rest-tave
- rn
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Calx (Full Release) [PC (Microsoft Windows)\, Xbox Series X|S]
-DTSTART;VALUE=DATE:20270121
-DTSTAMP:20261225T104445Z
-UID:calx-Full Release-2027-01-21@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/calx
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Calx (Full Release) [Nintendo Switch\, PlayStation 5]
-DTSTART;VALUE=DATE:20271231
-DTSTAMP:20261225T104445Z
-UID:calx-Full Release-2027-12-31@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/calx
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Waltz and Jam (Full Release) [Nintendo Switch 2\, PC (Microsoft Wi
- ndows)\, PlayStation 5]
-DTSTART;VALUE=DATE:20261203
-DTSTAMP:20261225T104445Z
-UID:waltz-and-jam-Full Release-2026-12-03@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/waltz-and-jam
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Muri: Wildwoods (Full Release) [Linux\, PC (Microsoft Windows)]
-DTSTART;VALUE=DATE:20261207
-DTSTAMP:20261225T104445Z
-UID:muri-wildwoods-Full Release-2026-12-07@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/muri-wildwoods
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Guns of Eschaton (Full Release) [PC (Microsoft Windows)\, PlayStat
- ion 5\, Xbox Series X|S]
-DTSTART;VALUE=DATE:20261208
-DTSTAMP:20261225T104445Z
-UID:guns-of-eschaton-Full Release-2026-12-08@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/guns-of-eschaton
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Road Kings (Full Release) [PC (Microsoft Windows)\, PlayStation 5
- \, Xbox Series X|S]
-DTSTART;VALUE=DATE:20270311
-DTSTAMP:20261225T104445Z
-UID:road-kings-Full Release-2027-03-11@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/road-kings
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Grindworm (Full Release) [PC (Microsoft Windows)]
-DTSTART;VALUE=DATE:20261231
-DTSTAMP:20261225T104445Z
-UID:grindworm-Full Release-2026-12-31@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/grindworm
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Citystate Metropolis (Early Access) [PC (Microsoft Windows)]
-DTSTART;VALUE=DATE:20261210
-DTSTAMP:20261225T104445Z
-UID:citystate-metropolis-Early Access-2026-12-10@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/citystate-metropolis
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Catechesis (Full Release) [Linux\, Mac\, PC (Microsoft Windows)]
-DTSTART;VALUE=DATE:20270930
-DTSTAMP:20261225T104445Z
-UID:catechesis-Full Release-2027-09-30@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/catechesis
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Sublustrum (Full Release) [PC (Microsoft Windows)]
-DTSTART;VALUE=DATE:20270331
-DTSTAMP:20261225T104445Z
-UID:sublustrum-Full Release-2027-03-31@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/sublustrum
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Demon Spore (Full Release) [PC (Microsoft Windows)]
-DTSTART;VALUE=DATE:20270331
-DTSTAMP:20261225T104445Z
-UID:demon-spore-Full Release-2027-03-31@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/demon-spore
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Final Fantasy XIV: Evercold (Full Release) [Mac\, Nintendo Switch 
- 2\, PC (Microsoft Windows)\, PlayStation 4\, PlayStation 5\, Xbox Series X
- |S]
-DTSTART;VALUE=DATE:20270223
-DTSTAMP:20261225T104445Z
-UID:final-fantasy-xiv-evercold-Full Release-2027-02-23@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/final-fantasy-xiv-evercold
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Final Fantasy XIV: Evercold (Advanced Access) [Mac\, Nintendo Swit
- ch 2\, PC (Microsoft Windows)\, PlayStation 4\, PlayStation 5\, Xbox Serie
- s X|S]
-DTSTART;VALUE=DATE:20270219
-DTSTAMP:20261225T104445Z
-UID:final-fantasy-xiv-evercold-Advanced Access-2027-02-19@pankomann.github
- .io
-DESCRIPTION:https://www.igdb.com/games/final-fantasy-xiv-evercold
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Alien Deathstorm (Full Release) [PC (Microsoft Windows)\, PlayStat
- ion 5\, Xbox Series X|S]
-DTSTART;VALUE=DATE:20270630
-DTSTAMP:20261225T104445Z
-UID:alien-deathstorm-Full Release-2027-06-30@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/alien-deathstorm
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Corpse Party II: Darkness Distortion (Full Release) [Nintendo Swit
- ch\, PC (Microsoft Windows)\, PlayStation 4\, PlayStation 5]
-DTSTART;VALUE=DATE:20270722
-DTSTAMP:20261225T104445Z
-UID:corpse-party-ii-darkness-distortion-Full Release-2027-07-22@pankomann.
- github.io
-DESCRIPTION:https://www.igdb.com/games/corpse-party-ii-darkness-distortion
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Fate/Extra Record (Full Release) [Nintendo Switch\, Nintendo Switc
- h 2\, PC (Microsoft Windows)\, PlayStation 4\, PlayStation 5]
-DTSTART;VALUE=DATE:20270128
-DTSTAMP:20261225T104445Z
-UID:fate-slash-extra-record-Full Release-2027-01-28@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/fate-slash-extra-record
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Azur Promilia (Full Release) [Android\, PC (Microsoft Windows)\, i
- OS]
-DTSTART;VALUE=DATE:20261126
-DTSTAMP:20261225T104445Z
-UID:azur-promilia-Full Release-2026-11-26@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/azur-promilia
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Nekome: Nazi Hunter (Full Release) [PC (Microsoft Windows)\, PlayS
- tation 5\, Xbox Series X|S]
-DTSTART;VALUE=DATE:20270331
-DTSTAMP:20261225T104445Z
-UID:nekome-nazi-hunter-Full Release-2027-03-31@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/nekome-nazi-hunter
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:My Femboy Roommate: Special Weekend (Full Release) [PC (Microsoft 
- Windows)]
-DTSTART;VALUE=DATE:20261231
-DTSTAMP:20261225T104445Z
-UID:my-femboy-roommate-special-weekend-Full Release-2026-12-31@pankomann.g
- ithub.io
-DESCRIPTION:https://www.igdb.com/games/my-femboy-roommate-special-weekend
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Don't Fret (Full Release) [PC (Microsoft Windows)\, PlayStation 5
- \, Xbox Series X|S]
-DTSTART;VALUE=DATE:20261208
-DTSTAMP:20261225T104445Z
-UID:dont-fret-Full Release-2026-12-08@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/dont-fret
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:V.E.D.A: The Awakening of Souls (Full Release) [PC (Microsoft Wind
- ows)]
-DTSTART;VALUE=DATE:20261231
-DTSTAMP:20261225T104445Z
-UID:v-dot-e-d-dot-a-the-awakening-of-souls-Full Release-2026-12-31@pankoma
- nn.github.io
-DESCRIPTION:https://www.igdb.com/games/v-dot-e-d-dot-a-the-awakening-of-so
- uls
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Super Mario Kart Deluxe (Full Release) [Super Nintendo Entertainme
- nt System]
-DTSTART;VALUE=DATE:20261225
-DTSTAMP:20261225T104445Z
-UID:super-mario-kart-deluxe-Full Release-2026-12-25@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/super-mario-kart-deluxe
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Dragon Quest Monsters: The Withered World (Full Release) [Nintendo
-  Switch\, Nintendo Switch 2\, PC (Microsoft Windows)\, PlayStation 5\, Xbo
+SUMMARY:Fable (Full Release) [PC (Microsoft Windows)\, PlayStation 5\, Xbo
  x Series X|S]
+DTSTART;VALUE=DATE:20270223
+DTSTAMP:20261226T101410Z
+UID:fable--1-Full Release-2027-02-23@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/fable--1
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Fantastic Haven (Full Release) [Linux\, Mac\, PC (Microsoft Window
+ s)]
+DTSTART;VALUE=DATE:20270331
+DTSTAMP:20261226T101410Z
+UID:fantastic-haven-Full Release-2027-03-31@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/fantastic-haven
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Forza Horizon 6: Racers Paradise (Full Release) [PC (Microsoft Win
+ dows)\, PlayStation 5\, Xbox Series X|S]
+DTSTART;VALUE=DATE:20270121
+DTSTAMP:20261226T101410Z
+UID:forza-horizon-6-racers-paradise-Full Release-2027-01-21@pankomann.gith
+ ub.io
+DESCRIPTION:https://www.igdb.com/games/forza-horizon-6-racers-paradise
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Firestorm (Full Release) [PC (Microsoft Windows)]
+DTSTART;VALUE=DATE:20261218
+DTSTAMP:20261226T101410Z
+UID:firestorm--1-Full Release-2026-12-18@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/firestorm--1
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Rayman Legends Retold (Full Release) [Nintendo Switch 2\, PC (Micr
+ osoft Windows)\, PlayStation 5\, Xbox Series X|S]
 DTSTART;VALUE=DATE:20261203
-DTSTAMP:20261225T104445Z
-UID:dragon-quest-monsters-the-withered-world-Full Release-2026-12-03@panko
- mann.github.io
-DESCRIPTION:https://www.igdb.com/games/dragon-quest-monsters-the-withered-
- world
+DTSTAMP:20261226T101410Z
+UID:rayman-legends-retold-Full Release-2026-12-03@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/rayman-legends-retold
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Football Story (Full Release) [Linux\, Mac\, PC (Microsoft Windows
- )]
-DTSTART;VALUE=DATE:20261204
-DTSTAMP:20261225T104445Z
-UID:football-story-Full Release-2026-12-04@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/football-story
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:To Kill a God (Full Release) [Xbox Series X|S]
-DTSTART;VALUE=DATE:20271231
-DTSTAMP:20261225T104445Z
-UID:to-kill-a-god-Full Release-2027-12-31@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/to-kill-a-god
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:The Backworld (Full Release) [PC (Microsoft Windows)]
-DTSTART;VALUE=DATE:20270630
-DTSTAMP:20261225T104445Z
-UID:the-backworld-Full Release-2027-06-30@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/the-backworld
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Erosion (Full Release) [PC (Microsoft Windows)\, PlayStation 5\, X
- box Series X|S]
-DTSTART;VALUE=DATE:20270402
-DTSTAMP:20261225T104445Z
-UID:erosion--1-Full Release-2027-04-02@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/erosion--1
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:The Regreening (Full Release) [PC (Microsoft Windows)]
-DTSTART;VALUE=DATE:20261205
-DTSTAMP:20261225T104445Z
-UID:the-regreening-Full Release-2026-12-05@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/the-regreening
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:HyperYuki: Snowboard Syndicate (Full Release) [Nintendo Switch 2\,
-  PC (Microsoft Windows)\, PlayStation 4\, PlayStation 5\, Xbox One\, Xbox 
- Series X|S]
-DTSTART;VALUE=DATE:20270630
-DTSTAMP:20261225T104445Z
-UID:hyperyuki-snowboard-syndicate-Full Release-2027-06-30@pankomann.github
- .io
-DESCRIPTION:https://www.igdb.com/games/hyperyuki-snowboard-syndicate
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Curse of the Crimson Stag (Full Release) [Nintendo Switch\, Ninten
- do Switch 2\, PC (Microsoft Windows)\, PlayStation 5\, Xbox Series X|S]
-DTSTART;VALUE=DATE:20270118
-DTSTAMP:20261225T104445Z
-UID:curse-of-the-crimson-stag-Full Release-2027-01-18@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/curse-of-the-crimson-stag
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Petal Runner (Full Release) [Nintendo Switch 2\, PC (Microsoft Win
- dows)]
-DTSTART;VALUE=DATE:20270308
-DTSTAMP:20261225T104445Z
-UID:petal-runner-Full Release-2027-03-08@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/petal-runner
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:A Date with Death 2: Remnants (Full Release) [Linux\, Mac\, PC (Mi
- crosoft Windows)]
-DTSTART;VALUE=DATE:20270301
-DTSTAMP:20261225T104445Z
-UID:a-date-with-death-2-remnants-Full Release-2027-03-01@pankomann.github.
- io
-DESCRIPTION:https://www.igdb.com/games/a-date-with-death-2-remnants
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Sock Dating Simulator (Full Release) [PC (Microsoft Windows)]
-DTSTART;VALUE=DATE:20270801
-DTSTAMP:20261225T104445Z
-UID:sock-dating-simulator-Full Release-2027-08-01@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/sock-dating-simulator
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Become (Full Release) [PC (Microsoft Windows)]
-DTSTART;VALUE=DATE:20270630
-DTSTAMP:20261225T104445Z
-UID:become-Full Release-2027-06-30@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/become
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Nine Rounds Rapid (Full Release) [PC (Microsoft Windows)]
-DTSTART;VALUE=DATE:20270331
-DTSTAMP:20261225T104445Z
-UID:nine-rounds-rapid-Full Release-2027-03-31@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/nine-rounds-rapid
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Dinghai: The Ocean Pillar (Full Release) [PC (Microsoft Windows)]
-DTSTART;VALUE=DATE:20261203
-DTSTAMP:20261225T104445Z
-UID:dinghai-the-ocean-pillar-Full Release-2026-12-03@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/dinghai-the-ocean-pillar
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Wardens of Avalon (Full Release) [PC (Microsoft Windows)]
-DTSTART;VALUE=DATE:20270209
-DTSTAMP:20261225T104445Z
-UID:wardens-of-avalon-Full Release-2027-02-09@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/wardens-of-avalon
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Children of Saturn (Full Release) [PC (Microsoft Windows)]
-DTSTART;VALUE=DATE:20270630
-DTSTAMP:20261225T104445Z
-UID:children-of-saturn-Full Release-2027-06-30@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/children-of-saturn
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Dear Passengers (Full Release) [PC (Microsoft Windows)]
-DTSTART;VALUE=DATE:20270331
-DTSTAMP:20261225T104445Z
-UID:dear-passengers-Full Release-2027-03-31@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/dear-passengers
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Armatus (Full Release) [Nintendo Switch 2\, PC (Microsoft Windows)
- \, PlayStation 5\, Xbox Series X|S]
-DTSTART;VALUE=DATE:20270107
-DTSTAMP:20261225T104445Z
-UID:armatus-Full Release-2027-01-07@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/armatus
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Hollow Home (Full Release) [PC (Microsoft Windows)]
-DTSTART;VALUE=DATE:20270127
-DTSTAMP:20261225T104445Z
-UID:hollow-home-Full Release-2027-01-27@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/hollow-home
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Gundam Rogue Orbit (Full Release) [PC (Microsoft Windows)\, PlaySt
- ation 5\, Xbox Series X|S]
-DTSTART;VALUE=DATE:20270305
-DTSTAMP:20261225T104445Z
-UID:gundam-rogue-orbit-Full Release-2027-03-05@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/gundam-rogue-orbit
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Barkour (Full Release) [PC (Microsoft Windows)\, PlayStation 5\, X
- box Series X|S]
-DTSTART;VALUE=DATE:20270331
-DTSTAMP:20261225T104445Z
-UID:barkour--1-Full Release-2027-03-31@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/barkour--1
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Eternal Anima (Full Release) [Nintendo Switch 2\, PC (Microsoft Wi
- ndows)\, PlayStation 5\, Xbox Series X|S]
-DTSTART;VALUE=DATE:20270304
-DTSTAMP:20261225T104445Z
-UID:eternal-anima-Full Release-2027-03-04@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/eternal-anima
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Resident Evil Requiem: Echoes of Spencer (Full Release) [Nintendo 
- Switch 2\, PC (Microsoft Windows)\, PlayStation 5\, Xbox Series X|S]
-DTSTART;VALUE=DATE:20270319
-DTSTAMP:20261225T104445Z
-UID:resident-evil-requiem-echoes-of-spencer-Full Release-2027-03-19@pankom
- ann.github.io
-DESCRIPTION:https://www.igdb.com/games/resident-evil-requiem-echoes-of-spe
- ncer
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Appulse (Full Release) [PC (Microsoft Windows)]
-DTSTART;VALUE=DATE:20261126
-DTSTAMP:20261225T104445Z
-UID:appulse-Full Release-2026-11-26@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/appulse
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Join Us (Full Release) [PC (Microsoft Windows)\, PlayStation 5\, X
- box Series X|S]
-DTSTART;VALUE=DATE:20270301
-DTSTAMP:20261225T104445Z
-UID:join-us-Full Release-2027-03-01@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/join-us
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Tropico 7 (Full Release) [Nintendo Switch 2\, PC (Microsoft Window
- s)\, PlayStation 5\, Xbox Series X|S]
+SUMMARY:Until Dawn 2 (Full Release) [PlayStation 5]
 DTSTART;VALUE=DATE:20270128
-DTSTAMP:20261225T104445Z
-UID:tropico-7-Full Release-2027-01-28@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/tropico-7
+DTSTAMP:20261226T101410Z
+UID:until-dawn-2-Full Release-2027-01-28@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/until-dawn-2
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Shadow of the Road (Alpha) [PC (Microsoft Windows)]
-DTSTART;VALUE=DATE:20250325
-DTSTAMP:20261225T104445Z
-UID:shadow-of-the-road-Alpha-2025-03-25@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/shadow-of-the-road
+SUMMARY:SlashZero (Full Release) [PC (Microsoft Windows)\, PlayStation 5]
+DTSTART;VALUE=DATE:20270331
+DTSTAMP:20261226T101410Z
+UID:slashzero-Full Release-2027-03-31@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/slashzero
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Shadow of the Road (Full Release) [PC (Microsoft Windows)]
+SUMMARY:Mr. Records (Full Release) [Nintendo Switch 2\, PC (Microsoft Wind
+ ows)\, PlayStation 5\, Xbox Series X|S]
+DTSTART;VALUE=DATE:20270325
+DTSTAMP:20261226T101410Z
+UID:mr-records-Full Release-2027-03-25@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/mr-records
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Trainwatch (Full Release) [PC (Microsoft Windows)]
 DTSTART;VALUE=DATE:20270310
-DTSTAMP:20261225T104445Z
-UID:shadow-of-the-road-Full Release-2027-03-10@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/shadow-of-the-road
+DTSTAMP:20261226T101410Z
+UID:trainwatch-Full Release-2027-03-10@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/trainwatch
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Blighted (Full Release) [Nintendo Switch 2\, PC (Microsoft Windows
- )]
-DTSTART;VALUE=DATE:20270630
-DTSTAMP:20261225T104445Z
-UID:blighted-Full Release-2027-06-30@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/blighted
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Metroid Ravenous (Full Release) [Nintendo Switch 2]
-DTSTART;VALUE=DATE:20270128
-DTSTAMP:20261225T104445Z
-UID:metroid-ravenous-Full Release-2027-01-28@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/metroid-ravenous
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Hunter: The Reckoning - Deathwish (Full Release) [PC (Microsoft Wi
- ndows)\, PlayStation 5\, Xbox Series X|S]
-DTSTART;VALUE=DATE:20270930
-DTSTAMP:20261225T104445Z
-UID:hunter-the-reckoning-deathwish-Full Release-2027-09-30@pankomann.githu
- b.io
-DESCRIPTION:https://www.igdb.com/games/hunter-the-reckoning-deathwish
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Atelier Karia: The Night Kingdom & the Guide of Memories (Full Rel
- ease) [Nintendo Switch 2\, PC (Microsoft Windows)\, PlayStation 5\, Xbox S
- eries X|S]
-DTSTART;VALUE=DATE:20270225
-DTSTAMP:20261225T104445Z
-UID:atelier-karia-the-night-kingdom-and-the-guide-of-memories-Full Release
- -2027-02-25@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/atelier-karia-the-night-kingdom-and
- -the-guide-of-memories
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Stage Tour (Full Release) [Nintendo Switch 2\, PC (Microsoft Windo
- ws)\, PlayStation 5\, Xbox Series X|S]
-DTSTART;VALUE=DATE:20261210
-DTSTAMP:20261225T104445Z
-UID:stage-tour-Full Release-2026-12-10@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/stage-tour
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:The Road of Dust and Sorrow (Full Release) [Nintendo Switch\, Nint
- endo Switch 2\, PC (Microsoft Windows)\, PlayStation 5\, Xbox Series X|S]
-DTSTART;VALUE=DATE:20270219
-DTSTAMP:20261225T104445Z
-UID:the-road-of-dust-and-sorrow-Full Release-2027-02-19@pankomann.github.i
- o
-DESCRIPTION:https://www.igdb.com/games/the-road-of-dust-and-sorrow
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Danganronpa 2x2 (Full Release) [Nintendo Switch\, Nintendo Switch 
- 2\, PC (Microsoft Windows)\, PlayStation 5\, Xbox Series X|S]
-DTSTART;VALUE=DATE:20270114
-DTSTAMP:20261225T104445Z
-UID:danganronpa-2x2-Full Release-2027-01-14@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/danganronpa-2x2
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Deserter (Full Release) [PC (Microsoft Windows)]
-DTSTART;VALUE=DATE:20270331
-DTSTAMP:20261225T104445Z
-UID:deserter-Full Release-2027-03-31@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/deserter
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Mik (Full Release) [Linux\, Mac\, PC (Microsoft Windows)]
+SUMMARY:Fart Together (Full Release) [Mac\, PC (Microsoft Windows)]
 DTSTART;VALUE=DATE:20261207
-DTSTAMP:20261225T104445Z
-UID:mik-Full Release-2026-12-07@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/mik
+DTSTAMP:20261226T101410Z
+UID:fart-together-Full Release-2026-12-07@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/fart-together
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Hunger (Early Access) [PC (Microsoft Windows)]
+DTSTART;VALUE=DATE:20261203
+DTSTAMP:20261226T101410Z
+UID:hunger--2-Early Access-2026-12-03@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/hunger--2
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Pony Island 2: Panda Circus (Full Release) [PC (Microsoft Windows)
+ ]
+DTSTART;VALUE=DATE:20270427
+DTSTAMP:20261226T101410Z
+UID:pony-island-2-panda-circus-Full Release-2027-04-27@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/pony-island-2-panda-circus
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Spyro: A Realm Beyond (Full Release) [Nintendo Switch 2\, PC (Micr
+ osoft Windows)\, PlayStation 5\, Xbox Series X|S]
+DTSTART;VALUE=DATE:20270402
+DTSTAMP:20261226T101410Z
+UID:spyro-a-realm-beyond-Full Release-2027-04-02@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/spyro-a-realm-beyond
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Crescent County (Full Release) [Linux\, PC (Microsoft Windows)\, P
+ layStation 5\, Xbox Series X|S]
+DTSTART;VALUE=DATE:20270930
+DTSTAMP:20261226T101410Z
+UID:crescent-county-Full Release-2027-09-30@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/crescent-county
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Wo Long 2: Wings of Ember (Full Release) [Nintendo Switch 2\, PC (
+ Microsoft Windows)\, PlayStation 5\, Xbox Series X|S]
+DTSTART;VALUE=DATE:20270304
+DTSTAMP:20261226T101410Z
+UID:wo-long-2-wings-of-ember-Full Release-2027-03-04@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/wo-long-2-wings-of-ember
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Grave Seasons (Full Release) [Nintendo Switch\, PC (Microsoft Wind
+ ows)\, PlayStation 5\, Xbox Series X|S]
+DTSTART;VALUE=DATE:20270309
+DTSTAMP:20261226T101410Z
+UID:grave-seasons-Full Release-2027-03-09@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/grave-seasons
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Witchbrook (Full Release) [Nintendo Switch\, Nintendo Switch 2\, P
+ C (Microsoft Windows)\, PlayStation 5\, Xbox One\, Xbox Series X|S]
+DTSTART;VALUE=DATE:20270128
+DTSTAMP:20261226T101410Z
+UID:witchbrook-Full Release-2027-01-28@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/witchbrook
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Squadron 42 (Full Release) [PC (Microsoft Windows)]
+DTSTART;VALUE=DATE:20270630
+DTSTAMP:20261226T101410Z
+UID:squadron-42-Full Release-2027-06-30@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/squadron-42
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Warhammer 40\,000: Dark Heresy (Full Release) [Mac\, PC (Microsoft
+  Windows)\, PlayStation 5\, Xbox Series X|S]
+DTSTART;VALUE=DATE:20270128
+DTSTAMP:20261226T101410Z
+UID:warhammer-40000-dark-heresy-Full Release-2027-01-28@pankomann.github.i
+ o
+DESCRIPTION:https://www.igdb.com/games/warhammer-40000-dark-heresy
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Apple Crumble (Full Release) [Linux\, Mac\, PC (Microsoft Windows)
+ ]
+DTSTART;VALUE=DATE:20261202
+DTSTAMP:20261226T101410Z
+UID:apple-crumble-Full Release-2026-12-02@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/apple-crumble
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Cat Secretary (Full Release) [PC (Microsoft Windows)]
+DTSTART;VALUE=DATE:20270120
+DTSTAMP:20261226T101410Z
+UID:cat-secretary-Full Release-2027-01-20@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/cat-secretary
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Clutch (Full Release) [PC (Microsoft Windows)\, PlayStation 5\, Xb
  ox Series X|S]
 DTSTART;VALUE=DATE:20270308
-DTSTAMP:20261225T104445Z
+DTSTAMP:20261226T101410Z
 UID:clutch--1-Full Release-2027-03-08@pankomann.github.io
 DESCRIPTION:https://www.igdb.com/games/clutch--1
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Clutch (Advanced Access) [PC (Microsoft Windows)]
 DTSTART;VALUE=DATE:20270303
-DTSTAMP:20261225T104445Z
+DTSTAMP:20261226T101410Z
 UID:clutch--1-Advanced Access-2027-03-03@pankomann.github.io
 DESCRIPTION:https://www.igdb.com/games/clutch--1
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:DDoD (Full Release) [PC (Microsoft Windows)]
 DTSTART;VALUE=DATE:20261231
-DTSTAMP:20261225T104445Z
+DTSTAMP:20261226T101410Z
 UID:ddod-Full Release-2026-12-31@pankomann.github.io
 DESCRIPTION:https://www.igdb.com/games/ddod
 END:VEVENT
@@ -858,7 +471,7 @@ BEGIN:VEVENT
 SUMMARY:Among Us Story: On Guard (Full Release) [Android\, Mac\, Nintendo 
  Switch\, Nintendo Switch 2\, PC (Microsoft Windows)\, iOS]
 DTSTART;VALUE=DATE:20270217
-DTSTAMP:20261225T104445Z
+DTSTAMP:20261226T101410Z
 UID:among-us-story-on-guard-Full Release-2027-02-17@pankomann.github.io
 DESCRIPTION:https://www.igdb.com/games/among-us-story-on-guard
 END:VEVENT
@@ -866,21 +479,14 @@ BEGIN:VEVENT
 SUMMARY:Edge of Memories (Full Release) [PC (Microsoft Windows)\, PlayStat
  ion 5\, Xbox Series X|S]
 DTSTART;VALUE=DATE:20261203
-DTSTAMP:20261225T104445Z
+DTSTAMP:20261226T101410Z
 UID:edge-of-memories-Full Release-2026-12-03@pankomann.github.io
 DESCRIPTION:https://www.igdb.com/games/edge-of-memories
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Firestorm (Full Release) [PC (Microsoft Windows)]
-DTSTART;VALUE=DATE:20261218
-DTSTAMP:20261225T104445Z
-UID:firestorm--1-Full Release-2026-12-18@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/firestorm--1
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Polyaris (Full Release) [PC (Microsoft Windows)]
 DTSTART;VALUE=DATE:20270119
-DTSTAMP:20261225T104445Z
+DTSTAMP:20261226T101410Z
 UID:polyaris-Full Release-2027-01-19@pankomann.github.io
 DESCRIPTION:https://www.igdb.com/games/polyaris
 END:VEVENT
@@ -888,7 +494,7 @@ BEGIN:VEVENT
 SUMMARY:Yu-Gi-Oh! Tag Force GX (Full Release) [Nintendo Switch\, Nintendo 
  Switch 2\, PC (Microsoft Windows)]
 DTSTART;VALUE=DATE:20270216
-DTSTAMP:20261225T104445Z
+DTSTAMP:20261226T101410Z
 UID:yu-gi-oh-tag-force-gx-Full Release-2027-02-16@pankomann.github.io
 DESCRIPTION:https://www.igdb.com/games/yu-gi-oh-tag-force-gx
 END:VEVENT
@@ -896,14 +502,14 @@ BEGIN:VEVENT
 SUMMARY:Psycho Dead (Full Release) [PC (Microsoft Windows)\, PlayStation 5
  ]
 DTSTART;VALUE=DATE:20270415
-DTSTAMP:20261225T104445Z
+DTSTAMP:20261226T101410Z
 UID:psycho-dead-Full Release-2027-04-15@pankomann.github.io
 DESCRIPTION:https://www.igdb.com/games/psycho-dead
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:The Duskbloods (Full Release) [Nintendo Switch 2]
 DTSTART;VALUE=DATE:20270318
-DTSTAMP:20261225T104445Z
+DTSTAMP:20261226T101410Z
 UID:the-duskbloods-Full Release-2027-03-18@pankomann.github.io
 DESCRIPTION:https://www.igdb.com/games/the-duskbloods
 END:VEVENT
@@ -911,7 +517,7 @@ BEGIN:VEVENT
 SUMMARY:BrokenLore: Ascend (Full Release) [PC (Microsoft Windows)\, PlaySt
  ation 5\, Xbox Series X|S]
 DTSTART;VALUE=DATE:20270107
-DTSTAMP:20261225T104445Z
+DTSTAMP:20261226T101410Z
 UID:brokenlore-ascend-Full Release-2027-01-07@pankomann.github.io
 DESCRIPTION:https://www.igdb.com/games/brokenlore-ascend
 END:VEVENT
@@ -919,7 +525,7 @@ BEGIN:VEVENT
 SUMMARY:Threads of Time (Full Release) [Nintendo Switch\, Nintendo Switch 
  2\, PC (Microsoft Windows)\, Xbox Series X|S]
 DTSTART;VALUE=DATE:20270930
-DTSTAMP:20261225T104445Z
+DTSTAMP:20261226T101410Z
 UID:threads-of-time--2-Full Release-2027-09-30@pankomann.github.io
 DESCRIPTION:https://www.igdb.com/games/threads-of-time--2
 END:VEVENT
@@ -927,7 +533,7 @@ BEGIN:VEVENT
 SUMMARY:Becrowned (Full Release) [Mac\, Nintendo Switch 2\, PC (Microsoft 
  Windows)\, PlayStation 5\, Xbox Series X|S]
 DTSTART;VALUE=DATE:20270331
-DTSTAMP:20261225T104445Z
+DTSTAMP:20261226T101410Z
 UID:becrowned-Full Release-2027-03-31@pankomann.github.io
 DESCRIPTION:https://www.igdb.com/games/becrowned
 END:VEVENT
@@ -936,7 +542,7 @@ SUMMARY:Thief: The Dark Project Remastered (Full Release) [Nintendo Switch
  \, Nintendo Switch 2\, PC (Microsoft Windows)\, PlayStation 4\, PlayStatio
  n 5\, Xbox Series X|S]
 DTSTART;VALUE=DATE:20261203
-DTSTAMP:20261225T104445Z
+DTSTAMP:20261226T101410Z
 UID:thief-the-dark-project-remastered-Full Release-2026-12-03@pankomann.gi
  thub.io
 DESCRIPTION:https://www.igdb.com/games/thief-the-dark-project-remastered
@@ -944,7 +550,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Deperson (Full Release) [Mac\, PC (Microsoft Windows)]
 DTSTART;VALUE=DATE:20270630
-DTSTAMP:20261225T104445Z
+DTSTAMP:20261226T101410Z
 UID:deperson-Full Release-2027-06-30@pankomann.github.io
 DESCRIPTION:https://www.igdb.com/games/deperson
 END:VEVENT
@@ -952,7 +558,7 @@ BEGIN:VEVENT
 SUMMARY:Tomb Raider: Legacy of Atlantis (Full Release) [Nintendo Switch 2
  \, PC (Microsoft Windows)\, PlayStation 5\, Xbox Series X|S]
 DTSTART;VALUE=DATE:20270212
-DTSTAMP:20261225T104445Z
+DTSTAMP:20261226T101410Z
 UID:tomb-raider-legacy-of-atlantis-Full Release-2027-02-12@pankomann.githu
  b.io
 DESCRIPTION:https://www.igdb.com/games/tomb-raider-legacy-of-atlantis
@@ -960,7 +566,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Croak (Full Release) [PC (Microsoft Windows)\, Xbox Series X|S]
 DTSTART;VALUE=DATE:20270301
-DTSTAMP:20261225T104445Z
+DTSTAMP:20261226T101410Z
 UID:croak--1-Full Release-2027-03-01@pankomann.github.io
 DESCRIPTION:https://www.igdb.com/games/croak--1
 END:VEVENT
@@ -968,45 +574,29 @@ BEGIN:VEVENT
 SUMMARY:Daba: Land of Water Scar (Full Release) [PC (Microsoft Windows)\, 
  PlayStation 5]
 DTSTART;VALUE=DATE:20270630
-DTSTAMP:20261225T104445Z
+DTSTAMP:20261226T101410Z
 UID:daba-land-of-water-scar-Full Release-2027-06-30@pankomann.github.io
 DESCRIPTION:https://www.igdb.com/games/daba-land-of-water-scar
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Prison Architect 2 (Full Release) [PC (Microsoft Windows)\, PlaySt
- ation 5\, Xbox Series X|S]
+SUMMARY:The Backworld (Full Release) [PC (Microsoft Windows)]
 DTSTART;VALUE=DATE:20270630
-DTSTAMP:20261225T104445Z
-UID:prison-architect-2-Full Release-2027-06-30@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/prison-architect-2
+DTSTAMP:20261226T101410Z
+UID:the-backworld-Full Release-2027-06-30@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/the-backworld
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Prison of Husks (Full Release) [Mac\, PC (Microsoft Windows)\, Pla
- yStation 5]
-DTSTART;VALUE=DATE:20270127
-DTSTAMP:20261225T104445Z
-UID:prison-of-husks-Full Release-2027-01-27@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/prison-of-husks
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Defilade (Early Access) [PC (Microsoft Windows)]
-DTSTART;VALUE=DATE:20261215
-DTSTAMP:20261225T104445Z
-UID:defilade-Early Access-2026-12-15@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/defilade
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Hark the Ghoul (Full Release) [Nintendo Switch\, Nintendo Switch 2
- \, PC (Microsoft Windows)\, PlayStation 5\, Xbox Series X|S]
-DTSTART;VALUE=DATE:20270121
-DTSTAMP:20261225T104445Z
-UID:hark-the-ghoul-Full Release-2027-01-21@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/hark-the-ghoul
+SUMMARY:Erosion (Full Release) [PC (Microsoft Windows)\, PlayStation 5\, X
+ box Series X|S]
+DTSTART;VALUE=DATE:20270402
+DTSTAMP:20261226T101410Z
+UID:erosion--1-Full Release-2027-04-02@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/erosion--1
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Drunken Goddess Reflux (Full Release) [PC (Microsoft Windows)]
 DTSTART;VALUE=DATE:20261208
-DTSTAMP:20261225T104445Z
+DTSTAMP:20261226T101410Z
 UID:drunken-goddess-reflux-Full Release-2026-12-08@pankomann.github.io
 DESCRIPTION:https://www.igdb.com/games/drunken-goddess-reflux
 END:VEVENT
@@ -1015,7 +605,7 @@ SUMMARY:He-Man and the Masters of the Universe: Dragon Pearl of Destructio
  n (Full Release) [Nintendo Switch\, PC (Microsoft Windows)\, PlayStation 4
  \, PlayStation 5\, Xbox One\, Xbox Series X|S]
 DTSTART;VALUE=DATE:20270204
-DTSTAMP:20261225T104445Z
+DTSTAMP:20261226T101410Z
 UID:he-man-and-the-masters-of-the-universe-dragon-pearl-of-destruction-Ful
  l Release-2027-02-04@pankomann.github.io
 DESCRIPTION:https://www.igdb.com/games/he-man-and-the-masters-of-the-unive
@@ -1025,376 +615,287 @@ BEGIN:VEVENT
 SUMMARY:RockBeasts (Full Release) [Nintendo Switch\, Nintendo Switch 2\, X
  box Series X|S]
 DTSTART;VALUE=DATE:20271231
-DTSTAMP:20261225T104445Z
+DTSTAMP:20261226T101410Z
 UID:rockbeasts-Full Release-2027-12-31@pankomann.github.io
 DESCRIPTION:https://www.igdb.com/games/rockbeasts
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:RockBeasts (Full Release) [PC (Microsoft Windows)\, PlayStation 5]
 DTSTART;VALUE=DATE:20270127
-DTSTAMP:20261225T104445Z
+DTSTAMP:20261226T101410Z
 UID:rockbeasts-Full Release-2027-01-27@pankomann.github.io
 DESCRIPTION:https://www.igdb.com/games/rockbeasts
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Shutter Story (Full Release) [PC (Microsoft Windows)]
-DTSTART;VALUE=DATE:20270119
-DTSTAMP:20261225T104445Z
-UID:shutter-story-Full Release-2027-01-19@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/shutter-story
+SUMMARY:The Regreening (Full Release) [PC (Microsoft Windows)]
+DTSTART;VALUE=DATE:20261205
+DTSTAMP:20261226T101410Z
+UID:the-regreening-Full Release-2026-12-05@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/the-regreening
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Metro 2039 (Full Release) [PC (Microsoft Windows)\, PlayStation 5
- \, Xbox Series X|S]
-DTSTART;VALUE=DATE:20270204
-DTSTAMP:20261225T104445Z
-UID:metro-2039-Full Release-2027-02-04@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/metro-2039
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Acts of Blood (Full Release) [PlayStation 5\, Xbox Series X|S]
-DTSTART;VALUE=DATE:20271231
-DTSTAMP:20261225T104445Z
-UID:acts-of-blood-Full Release-2027-12-31@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/acts-of-blood
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Acts of Blood (Full Release) [PC (Microsoft Windows)]
+SUMMARY:HyperYuki: Snowboard Syndicate (Full Release) [Nintendo Switch 2\,
+  PC (Microsoft Windows)\, PlayStation 4\, PlayStation 5\, Xbox One\, Xbox 
+ Series X|S]
 DTSTART;VALUE=DATE:20270630
-DTSTAMP:20261225T104445Z
-UID:acts-of-blood-Full Release-2027-06-30@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/acts-of-blood
+DTSTAMP:20261226T101410Z
+UID:hyperyuki-snowboard-syndicate-Full Release-2027-06-30@pankomann.github
+ .io
+DESCRIPTION:https://www.igdb.com/games/hyperyuki-snowboard-syndicate
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Haunted Paws (Full Release) [Nintendo Switch\, Nintendo Switch 2\,
-  PC (Microsoft Windows)\, PlayStation 4\, PlayStation 5\, Xbox Series X|S]
-DTSTART;VALUE=DATE:20270501
-DTSTAMP:20261225T104445Z
-UID:haunted-paws-Full Release-2027-05-01@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/haunted-paws
+SUMMARY:Curse of the Crimson Stag (Full Release) [Nintendo Switch\, Ninten
+ do Switch 2\, PC (Microsoft Windows)\, PlayStation 5\, Xbox Series X|S]
+DTSTART;VALUE=DATE:20270118
+DTSTAMP:20261226T101410Z
+UID:curse-of-the-crimson-stag-Full Release-2027-01-18@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/curse-of-the-crimson-stag
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Stranger Than Heaven (Full Release) [PC (Microsoft Windows)\, Play
- Station 5\, Xbox Series X|S]
-DTSTART;VALUE=DATE:20270115
-DTSTAMP:20261225T104445Z
-UID:stranger-than-heaven-Full Release-2027-01-15@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/stranger-than-heaven
+SUMMARY:Petal Runner (Full Release) [Nintendo Switch 2\, PC (Microsoft Win
+ dows)]
+DTSTART;VALUE=DATE:20270308
+DTSTAMP:20261226T101410Z
+UID:petal-runner-Full Release-2027-03-08@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/petal-runner
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Our Life: Now & Forever (Early Access) [Linux\, PC (Microsoft Wind
- ows)]
-DTSTART;VALUE=DATE:20261127
-DTSTAMP:20261225T104445Z
-UID:our-life-now-and-forever-Early Access-2026-11-27@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/our-life-now-and-forever
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Toxic Crusaders (Full Release) [Nintendo Switch\, PC (Microsoft Wi
- ndows)\, PlayStation 4\, PlayStation 5\, Xbox One\, Xbox Series X|S]
-DTSTART;VALUE=DATE:20270401
-DTSTAMP:20261225T104445Z
-UID:toxic-crusaders--4-Full Release-2027-04-01@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/toxic-crusaders--4
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Am I Nima (Full Release) [PC (Microsoft Windows)]
-DTSTART;VALUE=DATE:20261127
-DTSTAMP:20261225T104445Z
-UID:am-i-nima-Full Release-2026-11-27@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/am-i-nima
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Demon Bluff (Full Release) [PC (Microsoft Windows)]
-DTSTART;VALUE=DATE:20270331
-DTSTAMP:20261225T104445Z
-UID:demon-bluff-Full Release-2027-03-31@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/demon-bluff
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Phase Zero (Full Release) [PC (Microsoft Windows)]
-DTSTART;VALUE=DATE:20270311
-DTSTAMP:20261225T104445Z
-UID:phase-zero--1-Full Release-2027-03-11@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/phase-zero--1
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Turok: Origins (Full Release) [Nintendo Switch 2\, PC (Microsoft W
- indows)\, PlayStation 5\, Xbox Series X|S]
-DTSTART;VALUE=DATE:20270630
-DTSTAMP:20261225T104445Z
-UID:turok-origins-Full Release-2027-06-30@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/turok-origins
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Nonolith (Full Release) [Linux\, Mac\, PC (Microsoft Windows)]
-DTSTART;VALUE=DATE:20270331
-DTSTAMP:20261225T104445Z
-UID:nonolith-Full Release-2027-03-31@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/nonolith
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:The Simpsons: Hit & Run (Full Release) [PC (Microsoft Windows)]
-DTSTART;VALUE=DATE:20270930
-DTSTAMP:20261225T104445Z
-UID:the-simpsons-hit-and-run-Full Release-2027-09-30@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/the-simpsons-hit-and-run
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Petit Planet (Full Release) [Nintendo Switch 2]
-DTSTART;VALUE=DATE:20271231
-DTSTAMP:20261225T104445Z
-UID:petit-planet-Full Release-2027-12-31@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/petit-planet
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Petit Planet (Full Release) [Android\, PC (Microsoft Windows)\, iO
- S]
-DTSTART;VALUE=DATE:20261204
-DTSTAMP:20261225T104445Z
-UID:petit-planet-Full Release-2026-12-04@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/petit-planet
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Persona 4 Revival (Full Release) [Nintendo Switch 2]
-DTSTART;VALUE=DATE:20270520
-DTSTAMP:20261225T104445Z
-UID:persona-4-revival-Full Release-2027-05-20@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/persona-4-revival
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Persona 4 Revival (Full Release) [PC (Microsoft Windows)\, PlaySta
- tion 5\, Xbox Series X|S]
-DTSTART;VALUE=DATE:20270218
-DTSTAMP:20261225T104445Z
-UID:persona-4-revival-Full Release-2027-02-18@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/persona-4-revival
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Path of Exile 2 (Early Access) [PC (Microsoft Windows)\, PlayStati
- on 5\, Xbox Series X|S]
-DTSTART;VALUE=DATE:20241206
-DTSTAMP:20261225T104445Z
-UID:path-of-exile-2-Early Access-2024-12-06@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/path-of-exile-2
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Path of Exile 2 (Full Release) [Mac\, PC (Microsoft Windows)\, Pla
- yStation 5\, Xbox Series X|S]
-DTSTART;VALUE=DATE:20261211
-DTSTAMP:20261225T104445Z
-UID:path-of-exile-2-Full Release-2026-12-11@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/path-of-exile-2
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:The 9th Dragon (Full Release) [PC (Microsoft Windows)]
-DTSTART;VALUE=DATE:20270128
-DTSTAMP:20261225T104445Z
-UID:the-9th-dragon-Full Release-2027-01-28@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/the-9th-dragon
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Warhammer 40\,000: Dawn of War IV (Full Release) [PC (Microsoft Wi
- ndows)]
-DTSTART;VALUE=DATE:20261203
-DTSTAMP:20261225T104445Z
-UID:warhammer-40000-dawn-of-war-iv-Full Release-2026-12-03@pankomann.githu
- b.io
-DESCRIPTION:https://www.igdb.com/games/warhammer-40000-dawn-of-war-iv
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Warhammer 40\,000: Dawn of War IV (Advanced Access) [PC (Microsoft
-  Windows)]
-DTSTART;VALUE=DATE:20261130
-DTSTAMP:20261225T104445Z
-UID:warhammer-40000-dawn-of-war-iv-Advanced Access-2026-11-30@pankomann.gi
- thub.io
-DESCRIPTION:https://www.igdb.com/games/warhammer-40000-dawn-of-war-iv
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Canyons (Full Release) [PC (Microsoft Windows)\, PlayStation 5\, X
- box Series X|S]
-DTSTART;VALUE=DATE:20271101
-DTSTAMP:20261225T104445Z
-UID:canyons-Full Release-2027-11-01@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/canyons
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Fantastic Haven (Full Release) [Linux\, Mac\, PC (Microsoft Window
- s)]
-DTSTART;VALUE=DATE:20270331
-DTSTAMP:20261225T104445Z
-UID:fantastic-haven-Full Release-2027-03-31@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/fantastic-haven
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Street Fighter 6: Year 4 - Tifa (Full Release) [Nintendo Switch 2
- \, PC (Microsoft Windows)\, PlayStation 4\, PlayStation 5\, Xbox Series X|
- S]
-DTSTART;VALUE=DATE:20270126
-DTSTAMP:20261225T104445Z
-UID:street-fighter-6-year-4-tifa-Full Release-2027-01-26@pankomann.github.
- io
-DESCRIPTION:https://www.igdb.com/games/street-fighter-6-year-4-tifa
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Vale's Echo (Full Release) [Mac\, PC (Microsoft Windows)]
+SUMMARY:A Date with Death 2: Remnants (Full Release) [Linux\, Mac\, PC (Mi
+ crosoft Windows)]
 DTSTART;VALUE=DATE:20270301
-DTSTAMP:20261225T104445Z
-UID:vales-echo-Full Release-2027-03-01@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/vales-echo
+DTSTAMP:20261226T101410Z
+UID:a-date-with-death-2-remnants-Full Release-2027-03-01@pankomann.github.
+ io
+DESCRIPTION:https://www.igdb.com/games/a-date-with-death-2-remnants
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Fable (Advanced Access) [PC (Microsoft Windows)\, PlayStation 5\, 
- Xbox Series X|S]
-DTSTART;VALUE=DATE:20270218
-DTSTAMP:20261225T104445Z
-UID:fable--1-Advanced Access-2027-02-18@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/fable--1
+SUMMARY:Sock Dating Simulator (Full Release) [PC (Microsoft Windows)]
+DTSTART;VALUE=DATE:20270801
+DTSTAMP:20261226T101410Z
+UID:sock-dating-simulator-Full Release-2027-08-01@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/sock-dating-simulator
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Fable (Full Release) [PC (Microsoft Windows)\, PlayStation 5\, Xbo
- x Series X|S]
-DTSTART;VALUE=DATE:20270223
-DTSTAMP:20261225T104445Z
-UID:fable--1-Full Release-2027-02-23@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/fable--1
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Rayman Legends Retold (Full Release) [Nintendo Switch 2\, PC (Micr
- osoft Windows)\, PlayStation 5\, Xbox Series X|S]
-DTSTART;VALUE=DATE:20261203
-DTSTAMP:20261225T104445Z
-UID:rayman-legends-retold-Full Release-2026-12-03@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/rayman-legends-retold
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:SlashZero (Full Release) [PC (Microsoft Windows)\, PlayStation 5]
-DTSTART;VALUE=DATE:20270331
-DTSTAMP:20261225T104445Z
-UID:slashzero-Full Release-2027-03-31@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/slashzero
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Mr. Records (Full Release) [Nintendo Switch 2\, PC (Microsoft Wind
- ows)\, PlayStation 5\, Xbox Series X|S]
-DTSTART;VALUE=DATE:20270325
-DTSTAMP:20261225T104445Z
-UID:mr-records-Full Release-2027-03-25@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/mr-records
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Trainwatch (Full Release) [PC (Microsoft Windows)]
-DTSTART;VALUE=DATE:20270310
-DTSTAMP:20261225T104445Z
-UID:trainwatch-Full Release-2027-03-10@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/trainwatch
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Fart Together (Full Release) [Mac\, PC (Microsoft Windows)]
-DTSTART;VALUE=DATE:20261207
-DTSTAMP:20261225T104445Z
-UID:fart-together-Full Release-2026-12-07@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/fart-together
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Until Dawn 2 (Full Release) [PlayStation 5]
-DTSTART;VALUE=DATE:20270128
-DTSTAMP:20261225T104445Z
-UID:until-dawn-2-Full Release-2027-01-28@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/until-dawn-2
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Hunger (Early Access) [PC (Microsoft Windows)]
-DTSTART;VALUE=DATE:20261203
-DTSTAMP:20261225T104445Z
-UID:hunger--2-Early Access-2026-12-03@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/hunger--2
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Pony Island 2: Panda Circus (Full Release) [PC (Microsoft Windows)
- ]
-DTSTART;VALUE=DATE:20270427
-DTSTAMP:20261225T104445Z
-UID:pony-island-2-panda-circus-Full Release-2027-04-27@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/pony-island-2-panda-circus
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Spyro: A Realm Beyond (Full Release) [Nintendo Switch 2\, PC (Micr
- osoft Windows)\, PlayStation 5\, Xbox Series X|S]
-DTSTART;VALUE=DATE:20270402
-DTSTAMP:20261225T104445Z
-UID:spyro-a-realm-beyond-Full Release-2027-04-02@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/spyro-a-realm-beyond
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Crescent County (Full Release) [Linux\, PC (Microsoft Windows)\, P
- layStation 5\, Xbox Series X|S]
-DTSTART;VALUE=DATE:20270930
-DTSTAMP:20261225T104445Z
-UID:crescent-county-Full Release-2027-09-30@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/crescent-county
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Wo Long 2: Wings of Ember (Full Release) [Nintendo Switch 2\, PC (
- Microsoft Windows)\, PlayStation 5\, Xbox Series X|S]
-DTSTART;VALUE=DATE:20270304
-DTSTAMP:20261225T104445Z
-UID:wo-long-2-wings-of-ember-Full Release-2027-03-04@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/wo-long-2-wings-of-ember
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Grave Seasons (Full Release) [Nintendo Switch\, PC (Microsoft Wind
- ows)\, PlayStation 5\, Xbox Series X|S]
-DTSTART;VALUE=DATE:20270309
-DTSTAMP:20261225T104445Z
-UID:grave-seasons-Full Release-2027-03-09@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/grave-seasons
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Witchbrook (Full Release) [Nintendo Switch\, Nintendo Switch 2\, P
- C (Microsoft Windows)\, PlayStation 5\, Xbox One\, Xbox Series X|S]
-DTSTART;VALUE=DATE:20270128
-DTSTAMP:20261225T104445Z
-UID:witchbrook-Full Release-2027-01-28@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/witchbrook
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Squadron 42 (Full Release) [PC (Microsoft Windows)]
+SUMMARY:Become (Full Release) [PC (Microsoft Windows)]
 DTSTART;VALUE=DATE:20270630
-DTSTAMP:20261225T104445Z
-UID:squadron-42-Full Release-2027-06-30@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/squadron-42
+DTSTAMP:20261226T101410Z
+UID:become-Full Release-2027-06-30@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/become
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Warhammer 40\,000: Dark Heresy (Full Release) [Mac\, PC (Microsoft
-  Windows)\, PlayStation 5\, Xbox Series X|S]
-DTSTART;VALUE=DATE:20270128
-DTSTAMP:20261225T104445Z
-UID:warhammer-40000-dark-heresy-Full Release-2027-01-28@pankomann.github.i
- o
-DESCRIPTION:https://www.igdb.com/games/warhammer-40000-dark-heresy
+SUMMARY:Nine Rounds Rapid (Full Release) [PC (Microsoft Windows)]
+DTSTART;VALUE=DATE:20270331
+DTSTAMP:20261226T101410Z
+UID:nine-rounds-rapid-Full Release-2027-03-31@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/nine-rounds-rapid
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Apple Crumble (Full Release) [Linux\, Mac\, PC (Microsoft Windows)
- ]
-DTSTART;VALUE=DATE:20261202
-DTSTAMP:20261225T104445Z
-UID:apple-crumble-Full Release-2026-12-02@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/apple-crumble
+SUMMARY:Dinghai: The Ocean Pillar (Full Release) [PC (Microsoft Windows)]
+DTSTART;VALUE=DATE:20261203
+DTSTAMP:20261226T101410Z
+UID:dinghai-the-ocean-pillar-Full Release-2026-12-03@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/dinghai-the-ocean-pillar
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Cat Secretary (Full Release) [PC (Microsoft Windows)]
+SUMMARY:Wardens of Avalon (Full Release) [PC (Microsoft Windows)]
+DTSTART;VALUE=DATE:20270209
+DTSTAMP:20261226T101410Z
+UID:wardens-of-avalon-Full Release-2027-02-09@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/wardens-of-avalon
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Children of Saturn (Full Release) [PC (Microsoft Windows)]
+DTSTART;VALUE=DATE:20270630
+DTSTAMP:20261226T101410Z
+UID:children-of-saturn-Full Release-2027-06-30@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/children-of-saturn
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Dear Passengers (Full Release) [PC (Microsoft Windows)]
+DTSTART;VALUE=DATE:20270331
+DTSTAMP:20261226T101410Z
+UID:dear-passengers-Full Release-2027-03-31@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/dear-passengers
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Armatus (Full Release) [Nintendo Switch 2\, PC (Microsoft Windows)
+ \, PlayStation 5\, Xbox Series X|S]
+DTSTART;VALUE=DATE:20270107
+DTSTAMP:20261226T101410Z
+UID:armatus-Full Release-2027-01-07@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/armatus
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Hollow Home (Full Release) [PC (Microsoft Windows)]
+DTSTART;VALUE=DATE:20270127
+DTSTAMP:20261226T101410Z
+UID:hollow-home-Full Release-2027-01-27@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/hollow-home
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Gundam Rogue Orbit (Full Release) [PC (Microsoft Windows)\, PlaySt
+ ation 5\, Xbox Series X|S]
+DTSTART;VALUE=DATE:20270305
+DTSTAMP:20261226T101410Z
+UID:gundam-rogue-orbit-Full Release-2027-03-05@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/gundam-rogue-orbit
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Barkour (Full Release) [PC (Microsoft Windows)\, PlayStation 5\, X
+ box Series X|S]
+DTSTART;VALUE=DATE:20270331
+DTSTAMP:20261226T101410Z
+UID:barkour--1-Full Release-2027-03-31@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/barkour--1
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Eternal Anima (Full Release) [Nintendo Switch 2\, PC (Microsoft Wi
+ ndows)\, PlayStation 5\, Xbox Series X|S]
+DTSTART;VALUE=DATE:20270304
+DTSTAMP:20261226T101410Z
+UID:eternal-anima-Full Release-2027-03-04@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/eternal-anima
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Resident Evil Requiem: Echoes of Spencer (Full Release) [Nintendo 
+ Switch 2\, PC (Microsoft Windows)\, PlayStation 5\, Xbox Series X|S]
+DTSTART;VALUE=DATE:20270319
+DTSTAMP:20261226T101410Z
+UID:resident-evil-requiem-echoes-of-spencer-Full Release-2027-03-19@pankom
+ ann.github.io
+DESCRIPTION:https://www.igdb.com/games/resident-evil-requiem-echoes-of-spe
+ ncer
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Arcane Eats (Full Release) [PC (Microsoft Windows)]
+DTSTART;VALUE=DATE:20270303
+DTSTAMP:20261226T101410Z
+UID:arcane-eats-Full Release-2027-03-03@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/arcane-eats
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Kirby and the World Beyond (Full Release) [Nintendo Switch 2]
+DTSTART;VALUE=DATE:20270304
+DTSTAMP:20261226T101410Z
+UID:kirby-and-the-world-beyond-Full Release-2027-03-04@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/kirby-and-the-world-beyond
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:God of War Laufey (Full Release) [PlayStation 5]
+DTSTART;VALUE=DATE:20270520
+DTSTAMP:20261226T101410Z
+UID:god-of-war-laufey-Full Release-2027-05-20@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/god-of-war-laufey
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Usual June (Full Release) [Mac\, PC (Microsoft Windows)\, Xbox Ser
+ ies X|S]
 DTSTART;VALUE=DATE:20270120
-DTSTAMP:20261225T104445Z
-UID:cat-secretary-Full Release-2027-01-20@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/cat-secretary
+DTSTAMP:20261226T101410Z
+UID:usual-june-Full Release-2027-01-20@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/usual-june
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sale a Devolver (Full Release) [PC (Microsoft Windows)]
+DTSTART;VALUE=DATE:20270401
+DTSTAMP:20261226T101410Z
+UID:sale-a-devolver-Full Release-2027-04-01@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/sale-a-devolver
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sale a Devolver (Beta) [PC (Microsoft Windows)]
+DTSTART;VALUE=DATE:20261106
+DTSTAMP:20261226T101410Z
+UID:sale-a-devolver-Beta-2026-11-06@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/sale-a-devolver
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Lenin Street Geek Shop (Full Release) [PC (Microsoft Windows)]
+DTSTART;VALUE=DATE:20270122
+DTSTAMP:20261226T101410Z
+UID:lenin-street-geek-shop-Full Release-2027-01-22@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/lenin-street-geek-shop
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Shadow Sacrament: The Roots of Evil (Full Release) [PC (Microsoft 
+ Windows)]
+DTSTART;VALUE=DATE:20270630
+DTSTAMP:20261226T101410Z
+UID:shadow-sacrament-the-roots-of-evil-Full Release-2027-06-30@pankomann.g
+ ithub.io
+DESCRIPTION:https://www.igdb.com/games/shadow-sacrament-the-roots-of-evil
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Metroid Ravenous (Full Release) [Nintendo Switch 2]
+DTSTART;VALUE=DATE:20270128
+DTSTAMP:20261226T101410Z
+UID:metroid-ravenous-Full Release-2027-01-28@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/metroid-ravenous
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Hunter: The Reckoning - Deathwish (Full Release) [PC (Microsoft Wi
+ ndows)\, PlayStation 5\, Xbox Series X|S]
+DTSTART;VALUE=DATE:20270930
+DTSTAMP:20261226T101410Z
+UID:hunter-the-reckoning-deathwish-Full Release-2027-09-30@pankomann.githu
+ b.io
+DESCRIPTION:https://www.igdb.com/games/hunter-the-reckoning-deathwish
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Atelier Karia: The Night Kingdom & the Guide of Memories (Full Rel
+ ease) [Nintendo Switch 2\, PC (Microsoft Windows)\, PlayStation 5\, Xbox S
+ eries X|S]
+DTSTART;VALUE=DATE:20270225
+DTSTAMP:20261226T101410Z
+UID:atelier-karia-the-night-kingdom-and-the-guide-of-memories-Full Release
+ -2027-02-25@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/atelier-karia-the-night-kingdom-and
+ -the-guide-of-memories
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Stage Tour (Full Release) [Nintendo Switch 2\, PC (Microsoft Windo
+ ws)\, PlayStation 5\, Xbox Series X|S]
+DTSTART;VALUE=DATE:20261210
+DTSTAMP:20261226T101410Z
+UID:stage-tour-Full Release-2026-12-10@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/stage-tour
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Road of Dust and Sorrow (Full Release) [Nintendo Switch\, Nint
+ endo Switch 2\, PC (Microsoft Windows)\, PlayStation 5\, Xbox Series X|S]
+DTSTART;VALUE=DATE:20270219
+DTSTAMP:20261226T101410Z
+UID:the-road-of-dust-and-sorrow-Full Release-2027-02-19@pankomann.github.i
+ o
+DESCRIPTION:https://www.igdb.com/games/the-road-of-dust-and-sorrow
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Danganronpa 2x2 (Full Release) [Nintendo Switch\, Nintendo Switch 
+ 2\, PC (Microsoft Windows)\, PlayStation 5\, Xbox Series X|S]
+DTSTART;VALUE=DATE:20270114
+DTSTAMP:20261226T101410Z
+UID:danganronpa-2x2-Full Release-2027-01-14@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/danganronpa-2x2
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Deserter (Full Release) [PC (Microsoft Windows)]
+DTSTART;VALUE=DATE:20270331
+DTSTAMP:20261226T101410Z
+UID:deserter-Full Release-2027-03-31@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/deserter
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mik (Full Release) [Linux\, Mac\, PC (Microsoft Windows)]
+DTSTART;VALUE=DATE:20261207
+DTSTAMP:20261226T101410Z
+UID:mik-Full Release-2026-12-07@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/mik
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Out of Words (Full Release) [Nintendo Switch 2\, PC (Microsoft Win
  dows)\, PlayStation 5\, Xbox Series X|S]
 DTSTART;VALUE=DATE:20270331
-DTSTAMP:20261225T104445Z
+DTSTAMP:20261226T101410Z
 UID:out-of-words-Full Release-2027-03-31@pankomann.github.io
 DESCRIPTION:https://www.igdb.com/games/out-of-words
 END:VEVENT
@@ -1402,94 +903,101 @@ BEGIN:VEVENT
 SUMMARY:Postal 2 Redux (Full Release) [Linux\, Mac\, PC (Microsoft Windows
  )\, PlayStation 4\, PlayStation 5]
 DTSTART;VALUE=DATE:20270630
-DTSTAMP:20261225T104445Z
+DTSTAMP:20261226T101410Z
 UID:postal-2-redux-Full Release-2027-06-30@pankomann.github.io
 DESCRIPTION:https://www.igdb.com/games/postal-2-redux
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Wild Life (Full Release) [PC (Microsoft Windows)]
-DTSTART;VALUE=DATE:20270208
-DTSTAMP:20261225T104445Z
-UID:wild-life-Full Release-2027-02-08@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/wild-life
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Sword & Fairy: The Twin Blades (Full Release) [PC (Microsoft Windo
- ws)\, PlayStation 5]
-DTSTART;VALUE=DATE:20270528
-DTSTAMP:20261225T104445Z
-UID:sword-and-fairy-the-twin-blades-Full Release-2027-05-28@pankomann.gith
- ub.io
-DESCRIPTION:https://www.igdb.com/games/sword-and-fairy-the-twin-blades
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Forza Horizon 6: Racers Paradise (Full Release) [PC (Microsoft Win
- dows)\, PlayStation 5\, Xbox Series X|S]
-DTSTART;VALUE=DATE:20270121
-DTSTAMP:20261225T104445Z
-UID:forza-horizon-6-racers-paradise-Full Release-2027-01-21@pankomann.gith
- ub.io
-DESCRIPTION:https://www.igdb.com/games/forza-horizon-6-racers-paradise
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:13Z: The Zodiac Trials (Full Release) [PC (Microsoft Windows)\, Pl
- ayStation 5\, Xbox Series X|S]
-DTSTART;VALUE=DATE:20270114
-DTSTAMP:20261225T104445Z
-UID:13z-the-zodiac-trials-Full Release-2027-01-14@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/13z-the-zodiac-trials
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:13Z: The Zodiac Trials (Early Access) [Nintendo Switch 2]
-DTSTART;VALUE=DATE:20270114
-DTSTAMP:20261225T104445Z
-UID:13z-the-zodiac-trials-Early Access-2027-01-14@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/13z-the-zodiac-trials
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Rayman Origins: Enhanced Edition (Full Release) [Nintendo Switch 2
- \, PC (Microsoft Windows)\, PlayStation 5\, Xbox Series X|S]
-DTSTART;VALUE=DATE:20261203
-DTSTAMP:20261225T104445Z
-UID:rayman-origins-enhanced-edition-Full Release-2026-12-03@pankomann.gith
- ub.io
-DESCRIPTION:https://www.igdb.com/games/rayman-origins-enhanced-edition
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Arkheron (Early Access) [PC (Microsoft Windows)\, PlayStation 5\, 
- Xbox Series X|S]
-DTSTART;VALUE=DATE:20261127
-DTSTAMP:20261225T104445Z
-UID:arkheron-Early Access-2026-11-27@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/arkheron
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Arkheron (Offline) [PC (Microsoft Windows)\, PlayStation 5\, Xbox 
- Series X|S]
+SUMMARY:Grindworm (Full Release) [PC (Microsoft Windows)]
 DTSTART;VALUE=DATE:20261231
-DTSTAMP:20261225T104445Z
-UID:arkheron-Offline-2026-12-31@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/arkheron
+DTSTAMP:20261226T101410Z
+UID:grindworm-Full Release-2026-12-31@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/grindworm
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Guns 'n Goblins (Full Release) [PC (Microsoft Windows)]
+SUMMARY:Citystate Metropolis (Early Access) [PC (Microsoft Windows)]
+DTSTART;VALUE=DATE:20261210
+DTSTAMP:20261226T101410Z
+UID:citystate-metropolis-Early Access-2026-12-10@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/citystate-metropolis
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Catechesis (Full Release) [Linux\, Mac\, PC (Microsoft Windows)]
+DTSTART;VALUE=DATE:20270930
+DTSTAMP:20261226T101410Z
+UID:catechesis-Full Release-2027-09-30@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/catechesis
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sublustrum (Full Release) [PC (Microsoft Windows)]
+DTSTART;VALUE=DATE:20270331
+DTSTAMP:20261226T101410Z
+UID:sublustrum-Full Release-2027-03-31@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/sublustrum
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Demon Spore (Full Release) [PC (Microsoft Windows)]
+DTSTART;VALUE=DATE:20270331
+DTSTAMP:20261226T101410Z
+UID:demon-spore-Full Release-2027-03-31@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/demon-spore
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Final Fantasy XIV: Evercold (Full Release) [Mac\, Nintendo Switch 
+ 2\, PC (Microsoft Windows)\, PlayStation 4\, PlayStation 5\, Xbox Series X
+ |S]
+DTSTART;VALUE=DATE:20270223
+DTSTAMP:20261226T101410Z
+UID:final-fantasy-xiv-evercold-Full Release-2027-02-23@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/final-fantasy-xiv-evercold
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Final Fantasy XIV: Evercold (Advanced Access) [Mac\, Nintendo Swit
+ ch 2\, PC (Microsoft Windows)\, PlayStation 4\, PlayStation 5\, Xbox Serie
+ s X|S]
+DTSTART;VALUE=DATE:20270219
+DTSTAMP:20261226T101410Z
+UID:final-fantasy-xiv-evercold-Advanced Access-2027-02-19@pankomann.github
+ .io
+DESCRIPTION:https://www.igdb.com/games/final-fantasy-xiv-evercold
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Alien Deathstorm (Full Release) [PC (Microsoft Windows)\, PlayStat
+ ion 5\, Xbox Series X|S]
 DTSTART;VALUE=DATE:20270630
-DTSTAMP:20261225T104445Z
-UID:guns-n-goblins-Full Release-2027-06-30@pankomann.github.io
-DESCRIPTION:https://www.igdb.com/games/guns-n-goblins
+DTSTAMP:20261226T101410Z
+UID:alien-deathstorm-Full Release-2027-06-30@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/alien-deathstorm
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Corpse Party II: Darkness Distortion (Full Release) [Nintendo Swit
+ ch\, PC (Microsoft Windows)\, PlayStation 4\, PlayStation 5]
+DTSTART;VALUE=DATE:20270722
+DTSTAMP:20261226T101410Z
+UID:corpse-party-ii-darkness-distortion-Full Release-2027-07-22@pankomann.
+ github.io
+DESCRIPTION:https://www.igdb.com/games/corpse-party-ii-darkness-distortion
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Fate/Extra Record (Full Release) [Nintendo Switch\, Nintendo Switc
+ h 2\, PC (Microsoft Windows)\, PlayStation 4\, PlayStation 5]
+DTSTART;VALUE=DATE:20270128
+DTSTAMP:20261226T101410Z
+UID:fate-slash-extra-record-Full Release-2027-01-28@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/fate-slash-extra-record
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:The Talos Principle III (Full Release) [PC (Microsoft Windows)\, P
  layStation 5\, Xbox Series X|S]
 DTSTART;VALUE=DATE:20270311
-DTSTAMP:20261225T104445Z
+DTSTAMP:20261226T101410Z
 UID:the-talos-principle-iii-Full Release-2027-03-11@pankomann.github.io
 DESCRIPTION:https://www.igdb.com/games/the-talos-principle-iii
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Ratchet & Clank (Full Release) [PlayStation 4\, PlayStation 5]
 DTSTART;VALUE=DATE:20261215
-DTSTAMP:20261225T104445Z
+DTSTAMP:20261226T101410Z
 UID:ratchet-and-clank--3-Full Release-2026-12-15@pankomann.github.io
 DESCRIPTION:https://www.igdb.com/games/ratchet-and-clank--3
 END:VEVENT
@@ -1497,7 +1005,7 @@ BEGIN:VEVENT
 SUMMARY:Spine (Full Release) [PC (Microsoft Windows)\, PlayStation 5\, Xbo
  x Series X|S]
 DTSTART;VALUE=DATE:20270930
-DTSTAMP:20261225T104445Z
+DTSTAMP:20261226T101410Z
 UID:spine-Full Release-2027-09-30@pankomann.github.io
 DESCRIPTION:https://www.igdb.com/games/spine
 END:VEVENT
@@ -1505,7 +1013,7 @@ BEGIN:VEVENT
 SUMMARY:Back 4 Blood 2 (Full Release) [PC (Microsoft Windows)\, PlayStatio
  n 5\, Xbox Series X|S]
 DTSTART;VALUE=DATE:20270527
-DTSTAMP:20261225T104445Z
+DTSTAMP:20261226T101410Z
 UID:back-4-blood-2-Full Release-2027-05-27@pankomann.github.io
 DESCRIPTION:https://www.igdb.com/games/back-4-blood-2
 END:VEVENT
@@ -1513,7 +1021,7 @@ BEGIN:VEVENT
 SUMMARY:Company of Heroes: Definitive Edition (Full Release) [PC (Microsof
  t Windows)]
 DTSTART;VALUE=DATE:20270211
-DTSTAMP:20261225T104445Z
+DTSTAMP:20261226T101410Z
 UID:company-of-heroes-definitive-edition-Full Release-2027-02-11@pankomann
  .github.io
 DESCRIPTION:https://www.igdb.com/games/company-of-heroes-definitive-editio
@@ -1523,7 +1031,7 @@ BEGIN:VEVENT
 SUMMARY:Professor Layton and the New World of Steam (Full Release) [Ninten
  do Switch\, Nintendo Switch 2\, PC (Microsoft Windows)\, PlayStation 5]
 DTSTART;VALUE=DATE:20261210
-DTSTAMP:20261225T104445Z
+DTSTAMP:20261226T101410Z
 UID:professor-layton-and-the-new-world-of-steam-Full Release-2026-12-10@pa
  nkomann.github.io
 DESCRIPTION:https://www.igdb.com/games/professor-layton-and-the-new-world-
@@ -1532,14 +1040,14 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Sandcastle (Full Release) [Linux\, Mac\, PC (Microsoft Windows)]
 DTSTART;VALUE=DATE:20261215
-DTSTAMP:20261225T104445Z
+DTSTAMP:20261226T101410Z
 UID:sandcastle--1-Full Release-2026-12-15@pankomann.github.io
 DESCRIPTION:https://www.igdb.com/games/sandcastle--1
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Blind Descent (Early Access) [PC (Microsoft Windows)]
 DTSTART;VALUE=DATE:20261202
-DTSTAMP:20261225T104445Z
+DTSTAMP:20261226T101410Z
 UID:blind-descent-Early Access-2026-12-02@pankomann.github.io
 DESCRIPTION:https://www.igdb.com/games/blind-descent
 END:VEVENT
@@ -1547,15 +1055,492 @@ BEGIN:VEVENT
 SUMMARY:Elta: Defy All Gods (Full Release) [PC (Microsoft Windows)\, PlayS
  tation 5\, Xbox Series X|S]
 DTSTART;VALUE=DATE:20270202
-DTSTAMP:20261225T104445Z
+DTSTAMP:20261226T101410Z
 UID:elta-defy-all-gods-Full Release-2027-02-02@pankomann.github.io
 DESCRIPTION:https://www.igdb.com/games/elta-defy-all-gods
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Shutter Story (Full Release) [PC (Microsoft Windows)]
+DTSTART;VALUE=DATE:20270119
+DTSTAMP:20261226T101410Z
+UID:shutter-story-Full Release-2027-01-19@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/shutter-story
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Metro 2039 (Full Release) [PC (Microsoft Windows)\, PlayStation 5
+ \, Xbox Series X|S]
+DTSTART;VALUE=DATE:20270204
+DTSTAMP:20261226T101410Z
+UID:metro-2039-Full Release-2027-02-04@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/metro-2039
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Acts of Blood (Full Release) [PlayStation 5\, Xbox Series X|S]
+DTSTART;VALUE=DATE:20271231
+DTSTAMP:20261226T101410Z
+UID:acts-of-blood-Full Release-2027-12-31@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/acts-of-blood
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Acts of Blood (Full Release) [PC (Microsoft Windows)]
+DTSTART;VALUE=DATE:20270630
+DTSTAMP:20261226T101410Z
+UID:acts-of-blood-Full Release-2027-06-30@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/acts-of-blood
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Haunted Paws (Full Release) [Nintendo Switch\, Nintendo Switch 2\,
+  PC (Microsoft Windows)\, PlayStation 4\, PlayStation 5\, Xbox Series X|S]
+DTSTART;VALUE=DATE:20270501
+DTSTAMP:20261226T101410Z
+UID:haunted-paws-Full Release-2027-05-01@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/haunted-paws
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Frieda is Changing (Full Release) [Mac\, PC (Microsoft Windows)]
+DTSTART;VALUE=DATE:20270308
+DTSTAMP:20261226T101410Z
+UID:frieda-is-changing-Full Release-2027-03-08@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/frieda-is-changing
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Ananta (Full Release) [Android\, PC (Microsoft Windows)\, PlayStat
+ ion 5\, iOS]
+DTSTART;VALUE=DATE:20270115
+DTSTAMP:20261226T101410Z
+UID:ananta-Full Release-2027-01-15@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/ananta
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Deep Pixel Melancholy (Full Release) [PC (Microsoft Windows)]
+DTSTART;VALUE=DATE:20270119
+DTSTAMP:20261226T101410Z
+UID:deep-pixel-melancholy-Full Release-2027-01-19@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/deep-pixel-melancholy
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Broken Sword: The Smoking Mirror - Reforged (Full Release) [Linux
+ \, Mac\, Nintendo Switch\, PC (Microsoft Windows)\, PlayStation 5\, Xbox S
+ eries X|S]
+DTSTART;VALUE=DATE:20270121
+DTSTAMP:20261226T101410Z
+UID:broken-sword-the-smoking-mirror-reforged-Full Release-2027-01-21@panko
+ mann.github.io
+DESCRIPTION:https://www.igdb.com/games/broken-sword-the-smoking-mirror-ref
+ orged
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Phase Zero (Full Release) [PC (Microsoft Windows)]
+DTSTART;VALUE=DATE:20270311
+DTSTAMP:20261226T101410Z
+UID:phase-zero--1-Full Release-2027-03-11@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/phase-zero--1
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Turok: Origins (Full Release) [Nintendo Switch 2\, PC (Microsoft W
+ indows)\, PlayStation 5\, Xbox Series X|S]
+DTSTART;VALUE=DATE:20270630
+DTSTAMP:20261226T101410Z
+UID:turok-origins-Full Release-2027-06-30@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/turok-origins
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Trine 6: Together in Time (Full Release) [Nintendo Switch\, PC (Mi
+ crosoft Windows)\, PlayStation 5\, Xbox Series X|S]
+DTSTART;VALUE=DATE:20270304
+DTSTAMP:20261226T101410Z
+UID:trine-6-together-in-time-Full Release-2027-03-04@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/trine-6-together-in-time
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:ReVamp (Full Release) [PC (Microsoft Windows)\, PlayStation 5]
+DTSTART;VALUE=DATE:20270630
+DTSTAMP:20261226T101410Z
+UID:revamp-Full Release-2027-06-30@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/revamp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Persona 4 Revival (Full Release) [Nintendo Switch 2]
+DTSTART;VALUE=DATE:20270520
+DTSTAMP:20261226T101410Z
+UID:persona-4-revival-Full Release-2027-05-20@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/persona-4-revival
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Persona 4 Revival (Full Release) [PC (Microsoft Windows)\, PlaySta
+ tion 5\, Xbox Series X|S]
+DTSTART;VALUE=DATE:20270218
+DTSTAMP:20261226T101410Z
+UID:persona-4-revival-Full Release-2027-02-18@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/persona-4-revival
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Path of Exile 2 (Early Access) [PC (Microsoft Windows)\, PlayStati
+ on 5\, Xbox Series X|S]
+DTSTART;VALUE=DATE:20241206
+DTSTAMP:20261226T101410Z
+UID:path-of-exile-2-Early Access-2024-12-06@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/path-of-exile-2
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Path of Exile 2 (Full Release) [Mac\, PC (Microsoft Windows)\, Pla
+ yStation 5\, Xbox Series X|S]
+DTSTART;VALUE=DATE:20261211
+DTSTAMP:20261226T101410Z
+UID:path-of-exile-2-Full Release-2026-12-11@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/path-of-exile-2
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The 9th Dragon (Full Release) [PC (Microsoft Windows)]
+DTSTART;VALUE=DATE:20270128
+DTSTAMP:20261226T101410Z
+UID:the-9th-dragon-Full Release-2027-01-28@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/the-9th-dragon
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Warhammer 40\,000: Dawn of War IV (Full Release) [PC (Microsoft Wi
+ ndows)]
+DTSTART;VALUE=DATE:20261203
+DTSTAMP:20261226T101410Z
+UID:warhammer-40000-dawn-of-war-iv-Full Release-2026-12-03@pankomann.githu
+ b.io
+DESCRIPTION:https://www.igdb.com/games/warhammer-40000-dawn-of-war-iv
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Warhammer 40\,000: Dawn of War IV (Advanced Access) [PC (Microsoft
+  Windows)]
+DTSTART;VALUE=DATE:20261130
+DTSTAMP:20261226T101410Z
+UID:warhammer-40000-dawn-of-war-iv-Advanced Access-2026-11-30@pankomann.gi
+ thub.io
+DESCRIPTION:https://www.igdb.com/games/warhammer-40000-dawn-of-war-iv
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Canyons (Full Release) [PC (Microsoft Windows)\, PlayStation 5\, X
+ box Series X|S]
+DTSTART;VALUE=DATE:20271101
+DTSTAMP:20261226T101410Z
+UID:canyons-Full Release-2027-11-01@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/canyons
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Street Fighter 6: Year 4 - Tifa (Full Release) [Nintendo Switch 2
+ \, PC (Microsoft Windows)\, PlayStation 4\, PlayStation 5\, Xbox Series X|
+ S]
+DTSTART;VALUE=DATE:20270126
+DTSTAMP:20261226T101410Z
+UID:street-fighter-6-year-4-tifa-Full Release-2027-01-26@pankomann.github.
+ io
+DESCRIPTION:https://www.igdb.com/games/street-fighter-6-year-4-tifa
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Lords of the Fallen II (Full Release) [Nintendo Switch 2\, PC (Mic
+ rosoft Windows)\, PlayStation 5\, Xbox Series X|S]
+DTSTART;VALUE=DATE:20270429
+DTSTAMP:20261226T101410Z
+UID:lords-of-the-fallen-ii-Full Release-2027-04-29@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/lords-of-the-fallen-ii
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Chronoscript: The Endless End (Full Release) [PC (Microsoft Window
+ s)\, PlayStation 5\, Xbox Series X|S]
+DTSTART;VALUE=DATE:20270930
+DTSTAMP:20261226T101410Z
+UID:chronoscript-the-endless-end-Full Release-2027-09-30@pankomann.github.
+ io
+DESCRIPTION:https://www.igdb.com/games/chronoscript-the-endless-end
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Muramasa: Revenant Blades (Full Release) [Nintendo Switch\, Ninten
+ do Switch 2\, PC (Microsoft Windows)\, PlayStation 5]
+DTSTART;VALUE=DATE:20270204
+DTSTAMP:20261226T101410Z
+UID:muramasa-revenant-blades-Full Release-2027-02-04@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/muramasa-revenant-blades
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Join Us (Full Release) [PC (Microsoft Windows)\, PlayStation 5\, X
+ box Series X|S]
+DTSTART;VALUE=DATE:20270301
+DTSTAMP:20261226T101410Z
+UID:join-us-Full Release-2027-03-01@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/join-us
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Stranger Than Heaven (Full Release) [PC (Microsoft Windows)\, Play
+ Station 5\, Xbox Series X|S]
+DTSTART;VALUE=DATE:20270115
+DTSTAMP:20261226T101410Z
+UID:stranger-than-heaven-Full Release-2027-01-15@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/stranger-than-heaven
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Simpsons: Hit & Run (Full Release) [PC (Microsoft Windows)]
+DTSTART;VALUE=DATE:20270930
+DTSTAMP:20261226T101410Z
+UID:the-simpsons-hit-and-run-Full Release-2027-09-30@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/the-simpsons-hit-and-run
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Tropico 7 (Full Release) [Nintendo Switch 2\, PC (Microsoft Window
+ s)\, PlayStation 5\, Xbox Series X|S]
+DTSTART;VALUE=DATE:20270128
+DTSTAMP:20261226T101410Z
+UID:tropico-7-Full Release-2027-01-28@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/tropico-7
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Shadow of the Road (Alpha) [PC (Microsoft Windows)]
+DTSTART;VALUE=DATE:20250325
+DTSTAMP:20261226T101410Z
+UID:shadow-of-the-road-Alpha-2025-03-25@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/shadow-of-the-road
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Shadow of the Road (Full Release) [PC (Microsoft Windows)]
+DTSTART;VALUE=DATE:20270310
+DTSTAMP:20261226T101410Z
+UID:shadow-of-the-road-Full Release-2027-03-10@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/shadow-of-the-road
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Blighted (Full Release) [Nintendo Switch 2\, PC (Microsoft Windows
+ )]
+DTSTART;VALUE=DATE:20270630
+DTSTAMP:20261226T101410Z
+UID:blighted-Full Release-2027-06-30@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/blighted
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Another Door (Full Release) [PC (Microsoft Windows)]
+DTSTART;VALUE=DATE:20270331
+DTSTAMP:20261226T101410Z
+UID:another-door-Full Release-2027-03-31@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/another-door
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Acornia: Mirror Worlds (Full Release) [Nintendo Switch 2\, PC (Mic
+ rosoft Windows)\, PlayStation 5\, Xbox Series X|S]
+DTSTART;VALUE=DATE:20270304
+DTSTAMP:20261226T101410Z
+UID:acornia-mirror-worlds-Full Release-2027-03-04@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/acornia-mirror-worlds
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:AGX GP (Full Release) [PC (Microsoft Windows)]
+DTSTART;VALUE=DATE:20270331
+DTSTAMP:20261226T101410Z
+UID:agx-gp-Full Release-2027-03-31@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/agx-gp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Son of Thanjai (Full Release) [PC (Microsoft Windows)\, PlayStatio
+ n 5\, Xbox Series X|S]
+DTSTART;VALUE=DATE:20270630
+DTSTAMP:20261226T101410Z
+UID:son-of-thanjai-Full Release-2027-06-30@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/son-of-thanjai
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Dungeons & Dragons: Long Rest Tavern (Full Release) [PC (Microsoft
+  Windows)]
+DTSTART;VALUE=DATE:20270121
+DTSTAMP:20261226T101410Z
+UID:dungeons-and-dragons-long-rest-tavern-Full Release-2027-01-21@pankoman
+ n.github.io
+DESCRIPTION:https://www.igdb.com/games/dungeons-and-dragons-long-rest-tave
+ rn
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Calx (Full Release) [PC (Microsoft Windows)\, Xbox Series X|S]
+DTSTART;VALUE=DATE:20270121
+DTSTAMP:20261226T101410Z
+UID:calx-Full Release-2027-01-21@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/calx
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Calx (Full Release) [Nintendo Switch\, PlayStation 5]
+DTSTART;VALUE=DATE:20271231
+DTSTAMP:20261226T101410Z
+UID:calx-Full Release-2027-12-31@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/calx
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Waltz and Jam (Full Release) [Nintendo Switch 2\, PC (Microsoft Wi
+ ndows)\, PlayStation 5]
+DTSTART;VALUE=DATE:20261203
+DTSTAMP:20261226T101410Z
+UID:waltz-and-jam-Full Release-2026-12-03@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/waltz-and-jam
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Muri: Wildwoods (Full Release) [Linux\, PC (Microsoft Windows)]
+DTSTART;VALUE=DATE:20261207
+DTSTAMP:20261226T101410Z
+UID:muri-wildwoods-Full Release-2026-12-07@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/muri-wildwoods
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Guns of Eschaton (Full Release) [PC (Microsoft Windows)\, PlayStat
+ ion 5\, Xbox Series X|S]
+DTSTART;VALUE=DATE:20261208
+DTSTAMP:20261226T101410Z
+UID:guns-of-eschaton-Full Release-2026-12-08@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/guns-of-eschaton
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Road Kings (Full Release) [PC (Microsoft Windows)\, PlayStation 5
+ \, Xbox Series X|S]
+DTSTART;VALUE=DATE:20270311
+DTSTAMP:20261226T101410Z
+UID:road-kings-Full Release-2027-03-11@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/road-kings
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Wild Life (Full Release) [PC (Microsoft Windows)]
+DTSTART;VALUE=DATE:20270208
+DTSTAMP:20261226T101410Z
+UID:wild-life-Full Release-2027-02-08@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/wild-life
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sword & Fairy: The Twin Blades (Full Release) [PC (Microsoft Windo
+ ws)\, PlayStation 5]
+DTSTART;VALUE=DATE:20270528
+DTSTAMP:20261226T101410Z
+UID:sword-and-fairy-the-twin-blades-Full Release-2027-05-28@pankomann.gith
+ ub.io
+DESCRIPTION:https://www.igdb.com/games/sword-and-fairy-the-twin-blades
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:13Z: The Zodiac Trials (Full Release) [PC (Microsoft Windows)\, Pl
+ ayStation 5\, Xbox Series X|S]
+DTSTART;VALUE=DATE:20270114
+DTSTAMP:20261226T101410Z
+UID:13z-the-zodiac-trials-Full Release-2027-01-14@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/13z-the-zodiac-trials
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:13Z: The Zodiac Trials (Early Access) [Nintendo Switch 2]
+DTSTART;VALUE=DATE:20270114
+DTSTAMP:20261226T101410Z
+UID:13z-the-zodiac-trials-Early Access-2027-01-14@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/13z-the-zodiac-trials
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Rayman Origins: Enhanced Edition (Full Release) [Nintendo Switch 2
+ \, PC (Microsoft Windows)\, PlayStation 5\, Xbox Series X|S]
+DTSTART;VALUE=DATE:20261203
+DTSTAMP:20261226T101410Z
+UID:rayman-origins-enhanced-edition-Full Release-2026-12-03@pankomann.gith
+ ub.io
+DESCRIPTION:https://www.igdb.com/games/rayman-origins-enhanced-edition
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Arkheron (Early Access) [PC (Microsoft Windows)\, PlayStation 5\, 
+ Xbox Series X|S]
+DTSTART;VALUE=DATE:20261127
+DTSTAMP:20261226T101410Z
+UID:arkheron-Early Access-2026-11-27@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/arkheron
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Arkheron (Offline) [PC (Microsoft Windows)\, PlayStation 5\, Xbox 
+ Series X|S]
+DTSTART;VALUE=DATE:20261231
+DTSTAMP:20261226T101410Z
+UID:arkheron-Offline-2026-12-31@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/arkheron
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Guns 'n Goblins (Full Release) [PC (Microsoft Windows)]
+DTSTART;VALUE=DATE:20270630
+DTSTAMP:20261226T101410Z
+UID:guns-n-goblins-Full Release-2027-06-30@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/guns-n-goblins
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Nekome: Nazi Hunter (Full Release) [PC (Microsoft Windows)\, PlayS
+ tation 5\, Xbox Series X|S]
+DTSTART;VALUE=DATE:20270331
+DTSTAMP:20261226T101410Z
+UID:nekome-nazi-hunter-Full Release-2027-03-31@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/nekome-nazi-hunter
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:My Femboy Roommate: Special Weekend (Full Release) [PC (Microsoft 
+ Windows)]
+DTSTART;VALUE=DATE:20261231
+DTSTAMP:20261226T101410Z
+UID:my-femboy-roommate-special-weekend-Full Release-2026-12-31@pankomann.g
+ ithub.io
+DESCRIPTION:https://www.igdb.com/games/my-femboy-roommate-special-weekend
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Don't Fret (Full Release) [PC (Microsoft Windows)\, PlayStation 5
+ \, Xbox Series X|S]
+DTSTART;VALUE=DATE:20261208
+DTSTAMP:20261226T101410Z
+UID:dont-fret-Full Release-2026-12-08@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/dont-fret
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:V.E.D.A: The Awakening of Souls (Full Release) [PC (Microsoft Wind
+ ows)]
+DTSTART;VALUE=DATE:20261231
+DTSTAMP:20261226T101410Z
+UID:v-dot-e-d-dot-a-the-awakening-of-souls-Full Release-2026-12-31@pankoma
+ nn.github.io
+DESCRIPTION:https://www.igdb.com/games/v-dot-e-d-dot-a-the-awakening-of-so
+ uls
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Super Mario Kart Deluxe (Full Release) [Super Nintendo Entertainme
+ nt System]
+DTSTART;VALUE=DATE:20261225
+DTSTAMP:20261226T101410Z
+UID:super-mario-kart-deluxe-Full Release-2026-12-25@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/super-mario-kart-deluxe
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Dragon Quest Monsters: The Withered World (Full Release) [Nintendo
+  Switch\, Nintendo Switch 2\, PC (Microsoft Windows)\, PlayStation 5\, Xbo
+ x Series X|S]
+DTSTART;VALUE=DATE:20261203
+DTSTAMP:20261226T101410Z
+UID:dragon-quest-monsters-the-withered-world-Full Release-2026-12-03@panko
+ mann.github.io
+DESCRIPTION:https://www.igdb.com/games/dragon-quest-monsters-the-withered-
+ world
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Football Story (Full Release) [Linux\, Mac\, PC (Microsoft Windows
+ )]
+DTSTART;VALUE=DATE:20261204
+DTSTAMP:20261226T101410Z
+UID:football-story-Full Release-2026-12-04@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/football-story
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:To Kill a God (Full Release) [Xbox Series X|S]
+DTSTART;VALUE=DATE:20271231
+DTSTAMP:20261226T101410Z
+UID:to-kill-a-god-Full Release-2027-12-31@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/to-kill-a-god
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Prison Architect 2 (Full Release) [PC (Microsoft Windows)\, PlaySt
+ ation 5\, Xbox Series X|S]
+DTSTART;VALUE=DATE:20270630
+DTSTAMP:20261226T101410Z
+UID:prison-architect-2-Full Release-2027-06-30@pankomann.github.io
+DESCRIPTION:https://www.igdb.com/games/prison-architect-2
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:They Are Here: Alien Abduction Horror (Full Release) [PC (Microsof
  t Windows)\, PlayStation 5\, Xbox Series X|S]
 DTSTART;VALUE=DATE:20270204
-DTSTAMP:20261225T104445Z
+DTSTAMP:20261226T101410Z
 UID:they-are-here-alien-abduction-horror-Full Release-2027-02-04@pankomann
  .github.io
 DESCRIPTION:https://www.igdb.com/games/they-are-here-alien-abduction-horro
@@ -1565,7 +1550,7 @@ BEGIN:VEVENT
 SUMMARY:Exodus (Full Release) [PC (Microsoft Windows)\, PlayStation 5\, Xb
  ox Series X|S]
 DTSTART;VALUE=DATE:20270407
-DTSTAMP:20261225T104445Z
+DTSTAMP:20261226T101410Z
 UID:exodus--5-Full Release-2027-04-07@pankomann.github.io
 DESCRIPTION:https://www.igdb.com/games/exodus--5
 END:VEVENT
